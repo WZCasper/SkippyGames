@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:06:31Z",
+  "generated_at": "2026-11-29T15:33:30Z",
   "uah_to_rub_rate": 1.825344,
   "markup_rub": 500,
   "target_catalog_size": 10000,
@@ -798,7 +798,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -824,7 +824,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1192,
+      "price_rub": 1194,
       "is_free": false
     },
     {
@@ -1185,7 +1185,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1099,
+      "price_rub": 1101,
       "is_free": false
     },
     {
@@ -1397,7 +1397,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 822,
+      "price_rub": 823,
       "is_free": false
     },
     {
@@ -2290,14 +2290,14 @@
     {
       "id": 3375490,
       "title": "Block Block Block",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375490/7307354fc4cdb9468c84feb9215d9f74dc1ec812/header.jpg?t=1793826483",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375490/7307354fc4cdb9468c84feb9215d9f74dc1ec812/header.jpg?t=1795620683",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 918,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -2375,7 +2375,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 634,
+      "price_rub": 635,
       "is_free": false
     },
     {
@@ -2797,7 +2797,7 @@
     {
       "id": 4872590,
       "title": "Burger Maker",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872590/32d0690936678fde6421ec83ffc0b9930b40e940/header.jpg?t=1793160729",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4872590/32d0690936678fde6421ec83ffc0b9930b40e940/header.jpg?t=1795651775",
       "genres": [
         "Экшен"
       ],
@@ -2856,7 +2856,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
@@ -3053,7 +3053,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 594,
+      "price_rub": 595,
       "is_free": false
     },
     {
@@ -3183,7 +3183,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 855,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -3209,7 +3209,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 854,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -3456,7 +3456,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 737,
       "is_free": false
     },
     {
@@ -3573,7 +3573,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 854,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -3703,7 +3703,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -3963,7 +3963,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 737,
+      "price_rub": 666,
       "is_free": false
     },
     {
@@ -4108,7 +4108,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
@@ -4160,7 +4160,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -4417,7 +4417,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1010,
+      "price_rub": 1139,
       "is_free": false
     },
     {
@@ -4617,7 +4617,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 881,
+      "price_rub": 883,
       "is_free": false
     },
     {
@@ -5317,7 +5317,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -6146,7 +6146,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 725,
+      "price_rub": 726,
       "is_free": false
     },
     {
@@ -6185,7 +6185,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 725,
+      "price_rub": 726,
       "is_free": false
     },
     {
@@ -6328,7 +6328,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 919,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -6510,7 +6510,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 782,
+      "price_rub": 783,
       "is_free": false
     },
     {
@@ -6536,7 +6536,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 628,
       "is_free": false
     },
     {
@@ -7180,7 +7180,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 685,
+      "price_rub": 686,
       "is_free": false
     },
     {
@@ -7275,7 +7275,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 910,
+      "price_rub": 911,
       "is_free": false
     },
     {
@@ -7653,7 +7653,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2040,
+      "price_rub": 2042,
       "is_free": false
     },
     {
@@ -7770,7 +7770,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 771,
+      "price_rub": 730,
       "is_free": false
     },
     {
@@ -7809,7 +7809,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -7861,7 +7861,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 733,
+      "price_rub": 734,
       "is_free": false
     },
     {
@@ -7913,7 +7913,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1657,
+      "price_rub": 1659,
       "is_free": false
     },
     {
@@ -7986,7 +7986,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1318,
+      "price_rub": 1320,
       "is_free": false
     },
     {
@@ -8181,7 +8181,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
@@ -8272,7 +8272,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 918,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -8298,7 +8298,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 782,
+      "price_rub": 641,
       "is_free": false
     },
     {
@@ -8324,7 +8324,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 737,
       "is_free": false
     },
     {
@@ -8497,7 +8497,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1076,
+      "price_rub": 1079,
       "is_free": false
     },
     {
@@ -8850,7 +8850,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 538,
+      "price_rub": 549,
       "is_free": false
     },
     {
@@ -8993,13 +8993,13 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
       "id": 4844800,
       "title": "Hentai Succubus Puzzle",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4844800/d98ed28f03ba299bb07a71718f729772d7e79dec/header.jpg?t=1793311642",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4844800/d98ed28f03ba299bb07a71718f729772d7e79dec/header.jpg?t=1795856718",
       "genres": [
         "Экшен"
       ],
@@ -9162,7 +9162,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 697,
+      "price_rub": 783,
       "is_free": false
     },
     {
@@ -9439,7 +9439,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 854,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -9741,7 +9741,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 888,
+      "price_rub": 889,
       "is_free": false
     },
     {
@@ -9873,7 +9873,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1001,
+      "price_rub": 1002,
       "is_free": false
     },
     {
@@ -10195,7 +10195,7 @@
     {
       "id": 4757640,
       "title": "JULPAE",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757640/982686772ee7db4a91a4cf45d4adc6d7c65fdc33/header.jpg?t=1789732231",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757640/982686772ee7db4a91a4cf45d4adc6d7c65fdc33/header.jpg?t=1795881220",
       "genres": [
         "Экшен"
       ],
@@ -10319,7 +10319,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
@@ -10575,7 +10575,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 918,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -10878,7 +10878,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1110,
+      "price_rub": 1111,
       "is_free": false
     },
     {
@@ -11244,7 +11244,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 809,
+      "price_rub": 810,
       "is_free": false
     },
     {
@@ -11374,7 +11374,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 855,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -11595,7 +11595,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 717,
+      "price_rub": 673,
       "is_free": false
     },
     {
@@ -11673,7 +11673,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 957,
+      "price_rub": 1111,
       "is_free": false
     },
     {
@@ -11872,7 +11872,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 854,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -12036,7 +12036,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 737,
       "is_free": false
     },
     {
@@ -12140,7 +12140,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 649,
+      "price_rub": 650,
       "is_free": false
     },
     {
@@ -12257,7 +12257,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1092,
+      "price_rub": 1093,
       "is_free": false
     },
     {
@@ -12730,7 +12730,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 918,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -12955,7 +12955,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 937,
+      "price_rub": 719,
       "is_free": false
     },
     {
@@ -13046,7 +13046,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
@@ -13111,7 +13111,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 555,
       "is_free": false
     },
     {
@@ -13611,7 +13611,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 854,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -13782,7 +13782,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1463,
+      "price_rub": 1467,
       "is_free": false
     },
     {
@@ -14842,7 +14842,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
@@ -15409,7 +15409,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 983,
+      "price_rub": 984,
       "is_free": false
     },
     {
@@ -16223,7 +16223,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1138,
+      "price_rub": 1139,
       "is_free": false
     },
     {
@@ -16319,7 +16319,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1227,
+      "price_rub": 1228,
       "is_free": false
     },
     {
@@ -16384,7 +16384,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 737,
       "is_free": false
     },
     {
@@ -16627,7 +16627,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 782,
+      "price_rub": 783,
       "is_free": false
     },
     {
@@ -16766,7 +16766,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 918,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -16797,7 +16797,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 671,
+      "price_rub": 672,
       "is_free": false
     },
     {
@@ -16920,14 +16920,14 @@
     {
       "id": 4244040,
       "title": "Sector 13: Haunted Woods",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244040/4b397752a47953c44692b2c2290e674de04e676d/header.jpg?t=1794157565",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244040/731b87c0b1990bd3fe8c9037ce555b08c893d553/header.jpg?t=1795544078",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 855,
+      "price_rub": 748,
       "is_free": false
     },
     {
@@ -17013,7 +17013,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1201,
+      "price_rub": 1203,
       "is_free": false
     },
     {
@@ -17039,7 +17039,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 594,
+      "price_rub": 595,
       "is_free": false
     },
     {
@@ -17065,7 +17065,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1318,
+      "price_rub": 1320,
       "is_free": false
     },
     {
@@ -17234,7 +17234,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1001,
+      "price_rub": 1002,
       "is_free": false
     },
     {
@@ -17898,13 +17898,13 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 737,
       "is_free": false
     },
     {
       "id": 4028100,
       "title": "Soul Descent: Invade of Ether",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4028100/c488e0b7f0659ef99ad092c6ca52e7399ac14249/header.jpg?t=1790580356",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4028100/c488e0b7f0659ef99ad092c6ca52e7399ac14249/header.jpg?t=1795595273",
       "genres": [
         "Экшен"
       ],
@@ -17917,7 +17917,7 @@
     {
       "id": 4184720,
       "title": "Soul Descent: Invade of Ether R",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4184720/e575e79d9b4a4b68b94156acf91a59d0467e3e4e/header.jpg?t=1794905719",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4184720/e575e79d9b4a4b68b94156acf91a59d0467e3e4e/header.jpg?t=1795758731",
       "genres": [
         "Экшен"
       ],
@@ -18247,7 +18247,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 797,
+      "price_rub": 798,
       "is_free": false
     },
     {
@@ -18273,7 +18273,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 918,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -18419,7 +18419,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 782,
+      "price_rub": 783,
       "is_free": false
     },
     {
@@ -18484,7 +18484,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 919,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -18650,7 +18650,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 791,
+      "price_rub": 792,
       "is_free": false
     },
     {
@@ -18772,7 +18772,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1274,
+      "price_rub": 1276,
       "is_free": false
     },
     {
@@ -18928,7 +18928,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 782,
+      "price_rub": 783,
       "is_free": false
     },
     {
@@ -19053,7 +19053,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -19736,7 +19736,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -19833,14 +19833,14 @@
     {
       "id": 4412900,
       "title": "The Mutiny",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4412900/5813c1d52a9c5afcedd18303a43bd5a04dd82bf3/header.jpg?t=1794193134",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4412900/5813c1d52a9c5afcedd18303a43bd5a04dd82bf3/header.jpg?t=1795553643",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 772,
+      "price_rub": 774,
       "is_free": false
     },
     {
@@ -20014,7 +20014,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 571,
       "is_free": false
     },
     {
@@ -20279,7 +20279,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 877,
+      "price_rub": 878,
       "is_free": false
     },
     {
@@ -20318,7 +20318,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 690,
       "is_free": false
     },
     {
@@ -20531,7 +20531,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1037,
+      "price_rub": 1038,
       "is_free": false
     },
     {
@@ -20570,7 +20570,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 659,
+      "price_rub": 578,
       "is_free": false
     },
     {
@@ -20687,7 +20687,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 840,
+      "price_rub": 841,
       "is_free": false
     },
     {
@@ -21079,7 +21079,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 637,
+      "price_rub": 595,
       "is_free": false
     },
     {
@@ -21433,7 +21433,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 782,
+      "price_rub": 783,
       "is_free": false
     },
     {
@@ -22198,7 +22198,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -22237,7 +22237,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 638,
+      "price_rub": 639,
       "is_free": false
     },
     {
@@ -22932,7 +22932,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -22945,7 +22945,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1136,
+      "price_rub": 1139,
       "is_free": false
     },
     {
@@ -23028,7 +23028,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 881,
+      "price_rub": 883,
       "is_free": false
     },
     {
@@ -23132,7 +23132,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1036,
+      "price_rub": 1038,
       "is_free": false
     },
     {
@@ -23382,7 +23382,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1136,
+      "price_rub": 1139,
       "is_free": false
     },
     {
@@ -23434,7 +23434,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 809,
+      "price_rub": 810,
       "is_free": false
     },
     {
@@ -23594,7 +23594,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 682,
+      "price_rub": 683,
       "is_free": false
     },
     {
@@ -24049,7 +24049,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 737,
       "is_free": false
     },
     {
@@ -24335,7 +24335,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 594,
+      "price_rub": 595,
       "is_free": false
     },
     {
@@ -24413,7 +24413,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 660,
+      "price_rub": 661,
       "is_free": false
     },
     {
@@ -24712,7 +24712,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 575,
+      "price_rub": 595,
       "is_free": false
     },
     {

@@ -14,7 +14,7 @@
   "price_rub": 0,
   "is_free": true,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "q1qAnvUQei8",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4510790/646de8775ecb75ad13f8e49ec8dcd1265f921a5a/ss_646de8775ecb75ad13f8e49ec8dcd1265f921a5a.1920x1080.jpg?t=1792136810",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4510790/4bdab9877800a31292f351f74bbb21f77b625454/ss_4bdab9877800a31292f351f74bbb21f77b625454.1920x1080.jpg?t=1792136810",
@@ -27,5 +27,5 @@
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-11-23T16:44:53Z"
+  "updated_at": "2026-11-29T14:40:04Z"
 }
