@@ -11,7 +11,7 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 737,
+  "price_rub": 739,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
@@ -29,10 +29,10 @@
     {
       "id": 5629050,
       "name": "ePaperCraft SHIRYU - VOICE BATTLER SHIRYU",
-      "price_rub": 551,
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629050/6d5b72476aedcaf84b8eb4d4a8933c5cbdb4bcdb/header.jpg?t=1795527864"
+      "price_rub": 562,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629050/6d5b72476aedcaf84b8eb4d4a8933c5cbdb4bcdb/header.jpg?t=1795850698"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-11-27T01:43:31Z"
+  "updated_at": "2026-12-03T14:22:33Z"
 }
