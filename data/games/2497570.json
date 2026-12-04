@@ -14,21 +14,19 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 1046,
+  "price_rub": 772,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "SF_3eB3TesU",
+  "trailer_youtube_id": null,
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/9a37047526adb06e702b32af0dc9ba61eb1a4146/ss_9a37047526adb06e702b32af0dc9ba61eb1a4146.1920x1080.jpg?t=1795840791",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/fa67ee182de244abe36329b540e533d5e93fb091/ss_fa67ee182de244abe36329b540e533d5e93fb091.1920x1080.jpg?t=1795840791",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/4652ac00380f9020abc0cd38791c8efa0490f1be/ss_4652ac00380f9020abc0cd38791c8efa0490f1be.1920x1080.jpg?t=1795840791",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/640b86c617058469eed21a4117d87469a251601c/ss_640b86c617058469eed21a4117d87469a251601c.1920x1080.jpg?t=1795840791",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/b05249b73b349ee317358babfb6b918b33462a06/ss_b05249b73b349ee317358babfb6b918b33462a06.1920x1080.jpg?t=1795840791",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/cb9ca0289b00378d952615ab36e93653f23dca7d/ss_cb9ca0289b00378d952615ab36e93653f23dca7d.1920x1080.jpg?t=1795840791",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/34a92cf869726fab97a0961c75cf5caae60957b2/ss_34a92cf869726fab97a0961c75cf5caae60957b2.1920x1080.jpg?t=1795840791",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/f4c37ee5b05b838c618684f1bbf46645a89f4386/ss_f4c37ee5b05b838c618684f1bbf46645a89f4386.1920x1080.jpg?t=1795840791"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/255e642d1a964d51e0afa06472ce9f909407326a/ss_255e642d1a964d51e0afa06472ce9f909407326a.1920x1080.jpg?t=1795924350",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/6132bf5ba0c67587632040c366fb932096a54d0f/ss_6132bf5ba0c67587632040c366fb932096a54d0f.1920x1080.jpg?t=1795924350",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/b8efacef9565d178dddd90958b79a3c9174d99e6/ss_b8efacef9565d178dddd90958b79a3c9174d99e6.1920x1080.jpg?t=1795924350",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/1e66d9c2771dde4139d960aac09aaa5a13198bab/ss_1e66d9c2771dde4139d960aac09aaa5a13198bab.1920x1080.jpg?t=1795924350",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/5a469e9c1d45e5ddf3e971bf5f21e442c072e5e3/ss_5a469e9c1d45e5ddf3e971bf5f21e442c072e5e3.1920x1080.jpg?t=1795924350",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/bd37c5e2e9ce6527d4d274a3c4e5d6d962be12fd/ss_bd37c5e2e9ce6527d4d274a3c4e5d6d962be12fd.1920x1080.jpg?t=1795924350"
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-11-28T14:38:24Z"
+  "updated_at": "2026-12-04T20:30:02Z"
 }

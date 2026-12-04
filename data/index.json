@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:14:37Z",
+  "generated_at": "2026-12-04T20:52:35Z",
   "uah_to_rub_rate": 1.826794,
   "markup_rub": 500,
   "target_catalog_size": 10000,
@@ -720,7 +720,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1046,
+      "price_rub": 772,
       "is_free": false
     },
     {
@@ -1144,7 +1144,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 737,
+      "price_rub": 666,
       "is_free": false
     },
     {
@@ -1756,7 +1756,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 566,
+      "price_rub": 595,
       "is_free": false
     },
     {
@@ -1915,7 +1915,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 524,
+      "price_rub": 549,
       "is_free": false
     },
     {
@@ -2258,7 +2258,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 737,
+      "price_rub": 666,
       "is_free": false
     },
     {
@@ -2570,7 +2570,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 710,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -3456,7 +3456,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 810,
+      "price_rub": 811,
       "is_free": false
     },
     {
@@ -5145,7 +5145,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 836,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -5198,7 +5198,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 735,
+      "price_rub": 2873,
       "is_free": false
     },
     {
@@ -7612,7 +7612,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 683,
+      "price_rub": 591,
       "is_free": false
     },
     {
@@ -8179,7 +8179,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2105,
+      "price_rub": 2106,
       "is_free": false
     },
     {
@@ -9817,7 +9817,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 639,
+      "price_rub": 590,
       "is_free": false
     },
     {
@@ -10079,7 +10079,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 865,
+      "price_rub": 573,
       "is_free": false
     },
     {
@@ -11450,7 +11450,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1093,
+      "price_rub": 1094,
       "is_free": false
     },
     {
@@ -11632,7 +11632,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1814,
+      "price_rub": 1815,
       "is_free": false
     },
     {
@@ -11960,7 +11960,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2577,
+      "price_rub": 3604,
       "is_free": false
     },
     {
@@ -12786,14 +12786,14 @@
     {
       "id": 4916250,
       "title": "Mors: Idle Reaper",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916250/872d7fe2e351cb812e5f82541ea5480a024f0de0/header.jpg?t=1785436678",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916250/0f8797654d484a4abb97c5eb91b85ba0f4876699/header.jpg?t=1796171901",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 540,
+      "price_rub": 774,
       "is_free": false
     },
     {
@@ -13005,7 +13005,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 989,
+      "price_rub": 990,
       "is_free": false
     },
     {
@@ -13018,7 +13018,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 902,
+      "price_rub": 1002,
       "is_free": false
     },
     {
@@ -13348,7 +13348,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 810,
+      "price_rub": 811,
       "is_free": false
     },
     {
@@ -13602,14 +13602,14 @@
     {
       "id": 3894850,
       "title": "Nothing To Declare",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894850/cc1972873f77525f2aaaf84c6ccb88ac66521771/header.jpg?t=1795368678",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3894850/cc1972873f77525f2aaaf84c6ccb88ac66521771/header.jpg?t=1796400675",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 911,
+      "price_rub": 747,
       "is_free": false
     },
     {
@@ -13674,7 +13674,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1002,
+      "price_rub": 876,
       "is_free": false
     },
     {
@@ -14505,12 +14505,14 @@
       "title": "Pax Autocratica",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1067360/capsule_616x353.jpg",
       "genres": [
-        "Экшен"
+        "Выживание (Survival)",
+        "Экшен-адвенчуры",
+        "Экшен-РПГ (Action-RPG)"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 1632,
+      "price_rub": 1633,
       "is_free": false
     },
     {
@@ -15821,7 +15823,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1685,
+      "price_rub": 1686,
       "is_free": false
     },
     {
@@ -17883,7 +17885,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1595,
+      "price_rub": 1596,
       "is_free": false
     },
     {
@@ -18326,7 +18328,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 639,
+      "price_rub": 562,
       "is_free": false
     },
     {
@@ -20095,7 +20097,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 737,
+      "price_rub": 666,
       "is_free": false
     },
     {
@@ -21750,7 +21752,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 810,
+      "price_rub": 811,
       "is_free": false
     },
     {
