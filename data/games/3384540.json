@@ -1,8 +1,8 @@
 {
   "id": 3384540,
   "title": "Spirit of the Dome",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/48bd364a2ef567b75494eb9de0a8e09f9e9cddd4/header.jpg?t=1790201108",
-  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/8d855cb8b0e26cb8a440a832d8e733823b3d72ae/page_bg_raw.jpg?t=1790201108",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/adf66aab7b31943a26f1c87339172c8312b51200/header.jpg?t=1796759258",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/8d855cb8b0e26cb8a440a832d8e733823b3d72ae/page_bg_raw.jpg?t=1796759258",
   "description": "Its like bloons mixed with age of empires.",
   "description_short": "A tower defense game but instead of towers it's movable characters",
   "genres": [
@@ -11,21 +11,21 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 639,
+  "price_rub": 562,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/28812ca09abf10881d81b85a236ceeeb6fd3e396/ss_28812ca09abf10881d81b85a236ceeeb6fd3e396.1920x1080.jpg?t=1790201108",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/70a4daf24443be2be8c0ba3cf28560e52f10578c/ss_70a4daf24443be2be8c0ba3cf28560e52f10578c.1920x1080.jpg?t=1790201108",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/35ebbb8d3fc7fc3cd1e64a9bcb317ddf1d5d2e4d/ss_35ebbb8d3fc7fc3cd1e64a9bcb317ddf1d5d2e4d.1920x1080.jpg?t=1790201108",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/5cc58e2a15c5333be412a0826f3429b4af851977/ss_5cc58e2a15c5333be412a0826f3429b4af851977.1920x1080.jpg?t=1790201108",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/17b8d84761cbeb4c85c3aaad7fcc7117ee47fb58/ss_17b8d84761cbeb4c85c3aaad7fcc7117ee47fb58.1920x1080.jpg?t=1790201108",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/9a24f38d7ff05713260bf1f76d2f019922cc5f95/ss_9a24f38d7ff05713260bf1f76d2f019922cc5f95.1920x1080.jpg?t=1790201108",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/102c25162887995c63ca4485e690e71e8b6e9a83/ss_102c25162887995c63ca4485e690e71e8b6e9a83.1920x1080.jpg?t=1790201108",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/e41160dc59c512b7726224664fe6cf9fc63689b5/ss_e41160dc59c512b7726224664fe6cf9fc63689b5.1920x1080.jpg?t=1790201108"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/28812ca09abf10881d81b85a236ceeeb6fd3e396/ss_28812ca09abf10881d81b85a236ceeeb6fd3e396.1920x1080.jpg?t=1796759258",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/70a4daf24443be2be8c0ba3cf28560e52f10578c/ss_70a4daf24443be2be8c0ba3cf28560e52f10578c.1920x1080.jpg?t=1796759258",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/35ebbb8d3fc7fc3cd1e64a9bcb317ddf1d5d2e4d/ss_35ebbb8d3fc7fc3cd1e64a9bcb317ddf1d5d2e4d.1920x1080.jpg?t=1796759258",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/5cc58e2a15c5333be412a0826f3429b4af851977/ss_5cc58e2a15c5333be412a0826f3429b4af851977.1920x1080.jpg?t=1796759258",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/17b8d84761cbeb4c85c3aaad7fcc7117ee47fb58/ss_17b8d84761cbeb4c85c3aaad7fcc7117ee47fb58.1920x1080.jpg?t=1796759258",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/9a24f38d7ff05713260bf1f76d2f019922cc5f95/ss_9a24f38d7ff05713260bf1f76d2f019922cc5f95.1920x1080.jpg?t=1796759258",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/102c25162887995c63ca4485e690e71e8b6e9a83/ss_102c25162887995c63ca4485e690e71e8b6e9a83.1920x1080.jpg?t=1796759258",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384540/e41160dc59c512b7726224664fe6cf9fc63689b5/ss_e41160dc59c512b7726224664fe6cf9fc63689b5.1920x1080.jpg?t=1796759258"
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-06T14:59:14Z"
+  "updated_at": "2026-12-13T07:22:04Z"
 }
