@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 1696,
+  "price_rub": 1688,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "tkNdpNP-wWI",
+  "trailer_youtube_id": null,
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/090dd86eb5a4b1666806a62a34eea2d958ef949d/ss_090dd86eb5a4b1666806a62a34eea2d958ef949d.1920x1080.jpg?t=1796664401",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3079210/f9f9b8ba13630c7e64391024744a6f3ee44f5062/ss_f9f9b8ba13630c7e64391024744a6f3ee44f5062.1920x1080.jpg?t=1796664401",
@@ -29,19 +29,19 @@
     {
       "id": 4448010,
       "name": "Hell Let Loose: Vietnam - 2026 Field Supplies",
-      "price_rub": 1509,
+      "price_rub": 1503,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4448010/bd3856e19c227ad28b11b9f360161acbcdaa5a4d/header.jpg?t=1796652743"
     },
     {
       "id": 4448000,
       "name": "Field Supply: Green Berets & Navy SEALs",
-      "price_rub": 1066,
+      "price_rub": 1063,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4448000/322c2531229203b0ba0a4ba49ad3a0af75a4f29d/header.jpg?t=1796641313"
     },
     {
       "id": 4447990,
       "name": "Field Supply: ANZAC & NVA",
-      "price_rub": 1066,
+      "price_rub": 1063,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4447990/b94baa2cd817d76b43ca4c3322a676d5cab9d50a/header.jpg?t=1796641281"
     },
     {
@@ -58,5 +58,5 @@
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-08T17:19:44Z"
+  "updated_at": "2026-12-15T17:46:45Z"
 }

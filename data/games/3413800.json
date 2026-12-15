@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 1099,
+  "price_rub": 1096,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "gQf4Vya5PbI",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3413800/bce385b7b9c8d562b40be2919a8de380a12cc7f1/ss_bce385b7b9c8d562b40be2919a8de380a12cc7f1.1920x1080.jpg?t=1794388425",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3413800/d24206912469e191b2ef0c672cd603246f5f6b8a/ss_d24206912469e191b2ef0c672cd603246f5f6b8a.1920x1080.jpg?t=1794388425",
@@ -29,31 +29,31 @@
     {
       "id": 3669340,
       "name": "Hotel Tales Comics Vol.1 - \"The Curse of the Crown\"",
-      "price_rub": 550,
+      "price_rub": 549,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669340/4895d063518e10553086d78b6cc9605dc3b27312/header.jpg?t=1785515960"
     },
     {
       "id": 4655580,
       "name": "Hotel Tales Comics Vol.2 - \"The Bite That Broke Love\"",
-      "price_rub": 550,
+      "price_rub": 549,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655580/3bc337a898b63905f4f8793f70e3f922657ed4c0/header.jpg?t=1785515964"
     },
     {
       "id": 4082150,
       "name": "Hotel Tales - Artbook",
-      "price_rub": 728,
+      "price_rub": 727,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082150/7078c58b6d4b450c177fec4cade357816323be90/header.jpg?t=1785516943"
     },
     {
       "id": 4082160,
       "name": "Hotel Tales - Animations Pack",
-      "price_rub": 728,
+      "price_rub": 727,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082160/3609b5516eeb3507f19bc3a0583dfb9052f3457d/header.jpg?t=1785516945"
     },
     {
       "id": 4082170,
       "name": "Hotel Tales - Wallpapers Pack",
-      "price_rub": 682,
+      "price_rub": 681,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4082170/7d72fd88d4e9526b25721d65aa65067c0f9a6660/header.jpg?t=1785516947"
     },
     {
@@ -70,5 +70,5 @@
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-07T18:33:14Z"
+  "updated_at": "2026-12-15T17:16:06Z"
 }
