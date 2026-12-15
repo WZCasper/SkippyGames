@@ -1,8 +1,8 @@
 {
   "id": 3834290,
   "title": "ESTRELLAS MECANICAS - La gran chispa Tournament",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/6a325c25aa892323b24e415959650ae5e587e91c/header.jpg?t=1784524489",
-  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/87e844c2390b312a81502e4dc9a01694d0d2efc3/page_bg_raw.jpg?t=1784524489",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/5f337cb73526502f58e2b4a38ab036af7448da76/header.jpg?t=1796829579",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/87e844c2390b312a81502e4dc9a01694d0d2efc3/page_bg_raw.jpg?t=1796829579",
   "description": "\"Погрузитесь в захватывающую вселенную «Estrellas Mecánicas — Турнир великой искры»! Это динамичный экшен, в котором адреналин классических сайд-скроллеров в жанре beat 'em up идеально сочетается с интенсивностью и безумием платформенных шутеров. Примите участие в яростных битвах на арене против самых грозных бойцов космоса, каждый из которых обладает уникальными способностями.\n\nВыберите своего воина, освойте его специальные приемы и атаки и высвободите всю свою мощь на пути к вершине!\n\nНо за кулисами этого зрелища скрывается зловещая сущность, известная как «Vortexia X». Она организовала этот турнир с целью подпитать свои мрачные планы, поглощая отрицательное напряжение, которое воины излучают во время боя.\n\nВозьмите под свой контроль супергероев Стено и Коди: проникните на турнир, докопайтесь до истины и положите конец этой галактической угрозе, пока не стало слишком поздно!\"",
   "description_short": "&quot;Полный ураган! Наслаждайтесь динамичным жанром beat 'em up с элементами платформенного шутера в яростных боях на арене. Выберите своего воина, освойте его специальные атаки и проводите быстрые, плавные комбо в этом ретро-турнире, чтобы остановить галактическую угрозу.&quot;",
   "genres": [
@@ -11,27 +11,27 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 740,
+  "price_rub": 737,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/4b92f761bccbfe0f61689e8eaa694364393e1034/ss_4b92f761bccbfe0f61689e8eaa694364393e1034.1920x1080.jpg?t=1784524489",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/b2f4ce223404ce09aac46f3de8033e75032a3518/ss_b2f4ce223404ce09aac46f3de8033e75032a3518.1920x1080.jpg?t=1784524489",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/bf39673d8b52ddf5e423cad1b43f95626e8e3481/ss_bf39673d8b52ddf5e423cad1b43f95626e8e3481.1920x1080.jpg?t=1784524489",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/b681de00c9d47506d182f6ee5572648d5e6046e5/ss_b681de00c9d47506d182f6ee5572648d5e6046e5.1920x1080.jpg?t=1784524489",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/6219c57e6dc6139c58eea446b1c04533e8192ddd/ss_6219c57e6dc6139c58eea446b1c04533e8192ddd.1920x1080.jpg?t=1784524489",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/502a23ff299e0c1915e673ea21cf5334fcce7d53/ss_502a23ff299e0c1915e673ea21cf5334fcce7d53.1920x1080.jpg?t=1784524489",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/aad0494d6dc793042fe4d585b60bf4fd014b4bf9/ss_aad0494d6dc793042fe4d585b60bf4fd014b4bf9.1920x1080.jpg?t=1784524489"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/4b92f761bccbfe0f61689e8eaa694364393e1034/ss_4b92f761bccbfe0f61689e8eaa694364393e1034.1920x1080.jpg?t=1796829579",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/b2f4ce223404ce09aac46f3de8033e75032a3518/ss_b2f4ce223404ce09aac46f3de8033e75032a3518.1920x1080.jpg?t=1796829579",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/bf39673d8b52ddf5e423cad1b43f95626e8e3481/ss_bf39673d8b52ddf5e423cad1b43f95626e8e3481.1920x1080.jpg?t=1796829579",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/b681de00c9d47506d182f6ee5572648d5e6046e5/ss_b681de00c9d47506d182f6ee5572648d5e6046e5.1920x1080.jpg?t=1796829579",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/6219c57e6dc6139c58eea446b1c04533e8192ddd/ss_6219c57e6dc6139c58eea446b1c04533e8192ddd.1920x1080.jpg?t=1796829579",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/502a23ff299e0c1915e673ea21cf5334fcce7d53/ss_502a23ff299e0c1915e673ea21cf5334fcce7d53.1920x1080.jpg?t=1796829579",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3834290/aad0494d6dc793042fe4d585b60bf4fd014b4bf9/ss_aad0494d6dc793042fe4d585b60bf4fd014b4bf9.1920x1080.jpg?t=1796829579"
   ],
   "upsells": [
     {
       "id": 4932280,
       "name": "ESTRELLAS MECANICAS - La gran chispa Tournament Soundtrack",
-      "price_rub": 596,
+      "price_rub": 595,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932280/35670f742c6eff92856efd25af377c82f7b35ff8/header.jpg?t=1784903531"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-07T18:09:36Z"
+  "updated_at": "2026-12-15T00:16:09Z"
 }
