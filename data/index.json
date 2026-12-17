@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T21:23:22Z",
-  "uah_to_rub_rate": 1.827628,
+  "generated_at": "2026-12-17T04:35:06Z",
+  "uah_to_rub_rate": 1.838693,
   "markup_rub": 500,
   "target_catalog_size": 10000,
   "count": 1885,
@@ -275,7 +275,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1873,
+      "price_rub": 1861,
       "is_free": false
     },
     {
@@ -496,7 +496,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1286,
+      "price_rub": 1280,
       "is_free": false
     },
     {
@@ -678,7 +678,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1919,
+      "price_rub": 1907,
       "is_free": false
     },
     {
@@ -880,7 +880,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 862,
+      "price_rub": 859,
       "is_free": false
     },
     {
@@ -971,7 +971,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 663,
+      "price_rub": 772,
       "is_free": false
     },
     {
@@ -1228,7 +1228,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1010,
+      "price_rub": 1006,
       "is_free": false
     },
     {
@@ -1682,7 +1682,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 890,
+      "price_rub": 886,
       "is_free": false
     },
     {
@@ -1708,7 +1708,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 624,
+      "price_rub": 623,
       "is_free": false
     },
     {
@@ -1779,14 +1779,14 @@
     {
       "id": 3935020,
       "title": "Backyard Baseball",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935020/29488160e49de1080ac3e5cabad104df44e90974/header_alt_assets_1.jpg?t=1796069922",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935020/10ae84de59688050a1140103c1ecdbf987d8aeea/header.jpg?t=1796069922",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 1529,
+      "price_rub": 1861,
       "is_free": false
     },
     {
@@ -1932,7 +1932,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 785,
       "is_free": false
     },
     {
@@ -1997,7 +1997,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 600,
+      "price_rub": 599,
       "is_free": false
     },
     {
@@ -2268,14 +2268,14 @@
     {
       "id": 4637560,
       "title": "BleepWare Incrementals",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4637560/47c4f4c9baf6bdd42a73a9221a8109280e314795/header.jpg?t=1796711219",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4637560/47c4f4c9baf6bdd42a73a9221a8109280e314795/header.jpg?t=1796937771",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -2541,14 +2541,14 @@
     {
       "id": 4572730,
       "title": "Box Office Mayhem",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4572730/0b4f408b52fbdde09cd65df001380c10ccfb12c2/header.jpg?t=1795194154",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4572730/1e63e8510c7b444c90adbd1014cf5a0ea87104a4/header_alt_assets_0_russian.jpg?t=1797358638",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 890,
+      "price_rub": 886,
       "is_free": false
     },
     {
@@ -2886,7 +2886,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 596,
+      "price_rub": 548,
       "is_free": false
     },
     {
@@ -3855,7 +3855,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 685,
+      "price_rub": 684,
       "is_free": false
     },
     {
@@ -3881,7 +3881,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -3959,7 +3959,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1121,
+      "price_rub": 1116,
       "is_free": false
     },
     {
@@ -4081,7 +4081,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1121,
+      "price_rub": 1116,
       "is_free": false
     },
     {
@@ -4725,7 +4725,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -5472,7 +5472,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 624,
+      "price_rub": 623,
       "is_free": false
     },
     {
@@ -5937,7 +5937,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 730,
+      "price_rub": 728,
       "is_free": false
     },
     {
@@ -6121,7 +6121,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 624,
+      "price_rub": 623,
       "is_free": false
     },
     {
@@ -6654,7 +6654,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -6761,7 +6761,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -6813,7 +6813,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 815,
+      "price_rub": 813,
       "is_free": false
     },
     {
@@ -7116,7 +7116,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1121,
+      "price_rub": 1116,
       "is_free": false
     },
     {
@@ -7514,7 +7514,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 658,
+      "price_rub": 656,
       "is_free": false
     },
     {
@@ -7567,7 +7567,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 3282,
+      "price_rub": 3258,
       "is_free": false
     },
     {
@@ -9418,7 +9418,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -9496,7 +9496,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 890,
+      "price_rub": 886,
       "is_free": false
     },
     {
@@ -9850,7 +9850,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -10367,7 +10367,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 600,
+      "price_rub": 599,
       "is_free": false
     },
     {
@@ -10675,7 +10675,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -10818,7 +10818,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 685,
+      "price_rub": 684,
       "is_free": false
     },
     {
@@ -10883,7 +10883,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 815,
+      "price_rub": 813,
       "is_free": false
     },
     {
@@ -11340,7 +11340,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 704,
+      "price_rub": 702,
       "is_free": false
     },
     {
@@ -11567,14 +11567,14 @@
     {
       "id": 4784680,
       "title": "MILKY COWGIRLSVERSE",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784680/202ba8012d404af2905d8388acd95ba5c1410071/header.jpg?t=1785175567",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4784680/202ba8012d404af2905d8388acd95ba5c1410071/header.jpg?t=1797273119",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 806,
+      "price_rub": 1006,
       "is_free": false
     },
     {
@@ -12449,7 +12449,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 685,
+      "price_rub": 684,
       "is_free": false
     },
     {
@@ -12605,7 +12605,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1149,
+      "price_rub": 1144,
       "is_free": false
     },
     {
@@ -12657,7 +12657,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -12740,7 +12740,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 890,
+      "price_rub": 886,
       "is_free": false
     },
     {
@@ -12860,7 +12860,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 785,
       "is_free": false
     },
     {
@@ -13004,7 +13004,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 992,
+      "price_rub": 987,
       "is_free": false
     },
     {
@@ -13173,7 +13173,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 973,
+      "price_rub": 969,
       "is_free": false
     },
     {
@@ -13860,7 +13860,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1919,
+      "price_rub": 1907,
       "is_free": false
     },
     {
@@ -13873,7 +13873,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 739,
+      "price_rub": 737,
       "is_free": false
     },
     {
@@ -14042,7 +14042,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 785,
       "is_free": false
     },
     {
@@ -14347,7 +14347,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -14447,7 +14447,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 685,
+      "price_rub": 684,
       "is_free": false
     },
     {
@@ -14767,7 +14767,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -14845,7 +14845,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1149,
+      "price_rub": 1144,
       "is_free": false
     },
     {
@@ -15122,7 +15122,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -15161,7 +15161,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1047,
+      "price_rub": 1042,
       "is_free": false
     },
     {
@@ -15187,7 +15187,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 992,
+      "price_rub": 987,
       "is_free": false
     },
     {
@@ -15585,7 +15585,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 685,
+      "price_rub": 684,
       "is_free": false
     },
     {
@@ -16028,7 +16028,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -16322,7 +16322,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 862,
+      "price_rub": 859,
       "is_free": false
     },
     {
@@ -16589,7 +16589,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -16684,7 +16684,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 730,
+      "price_rub": 728,
       "is_free": false
     },
     {
@@ -16758,7 +16758,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 684,
+      "price_rub": 682,
       "is_free": false
     },
     {
@@ -17473,7 +17473,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -17521,7 +17521,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 882,
+      "price_rub": 879,
       "is_free": false
     },
     {
@@ -17612,7 +17612,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 773,
+      "price_rub": 770,
       "is_free": false
     },
     {
@@ -18222,7 +18222,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -18463,7 +18463,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -19007,14 +19007,14 @@
     {
       "id": 4745310,
       "title": "Tachyon Fire",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745310/71e1d3e5f8f7da3f485ef29cbc78718a4c136e16/header.jpg?t=1796788840",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4745310/71e1d3e5f8f7da3f485ef29cbc78718a4c136e16/header.jpg?t=1797060768",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 927,
+      "price_rub": 923,
       "is_free": false
     },
     {
@@ -19516,7 +19516,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 587,
+      "price_rub": 586,
       "is_free": false
     },
     {
@@ -19715,7 +19715,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 973,
+      "price_rub": 969,
       "is_free": false
     },
     {
@@ -19754,7 +19754,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 524,
+      "price_rub": 923,
       "is_free": false
     },
     {
@@ -20128,7 +20128,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 778,
+      "price_rub": 776,
       "is_free": false
     },
     {
@@ -20245,7 +20245,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -20496,7 +20496,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 890,
+      "price_rub": 886,
       "is_free": false
     },
     {
@@ -21555,7 +21555,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -22099,7 +22099,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 815,
+      "price_rub": 813,
       "is_free": false
     },
     {
@@ -22298,7 +22298,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 917,
+      "price_rub": 914,
       "is_free": false
     },
     {
@@ -22324,7 +22324,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -22337,7 +22337,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -22711,7 +22711,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 704,
+      "price_rub": 702,
       "is_free": false
     },
     {
@@ -23009,7 +23009,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -23139,7 +23139,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 949,
+      "price_rub": 1024,
       "is_free": false
     },
     {
@@ -23874,7 +23874,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 785,
       "is_free": false
     },
     {
@@ -23926,7 +23926,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 754,
+      "price_rub": 752,
       "is_free": false
     },
     {
@@ -24563,7 +24563,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1094,
+      "price_rub": 1088,
       "is_free": false
     },
     {
@@ -24875,7 +24875,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 741,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -24901,7 +24901,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 851,
+      "price_rub": 886,
       "is_free": false
     },
     {
