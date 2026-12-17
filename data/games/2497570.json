@@ -14,10 +14,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 773,
+  "price_rub": 1050,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "c2mYj_wbPwg",
+  "trailer_youtube_id": null,
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/255e642d1a964d51e0afa06472ce9f909407326a/ss_255e642d1a964d51e0afa06472ce9f909407326a.1920x1080.jpg?t=1796616010",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2497570/6132bf5ba0c67587632040c366fb932096a54d0f/ss_6132bf5ba0c67587632040c366fb932096a54d0f.1920x1080.jpg?t=1796616010",
@@ -28,5 +28,5 @@
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-10T11:48:00Z"
+  "updated_at": "2026-12-17T12:08:39Z"
 }
