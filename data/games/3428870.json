@@ -1,8 +1,8 @@
 {
   "id": 3428870,
   "title": "Disconnect 2",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/61da44fe1fd92362649a3f57331a056d327a4c64/header.jpg?t=1797143525",
-  "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3428870?t=1797143525",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/61da44fe1fd92362649a3f57331a056d327a4c64/header.jpg?t=1797424028",
+  "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/3428870?t=1797424028",
   "description": "Я создал игру о своей собаке\n\nКаждый прыжок имеет значение. Освойте управление. Найдите путь вперёд.\n\nМчитесь по странному чёрно-белому миру в динамичном и требующем сосредоточенности 3D-приключении в жанре «платформер-головоломка», где земля исчезает прямо под вашими ногами. Двигайтесь быстро, планируйте маршрут и доводите свои навыки до предела, ища монеты, бонусы, скрытые секреты — и подсказки к загадочной истории.\n\nТОЧНЫЕ ПЛАТФОРМЕРНЫЕ ДВИЖЕНИЯ\n\nДвигайся быстро. Думай наперед. Вкладывайся в каждый прыжок.\n\nМчись от платформы к платформе, пока они не уменьшаются и не исчезают под тобой. Здесь нет места для колебаний. Выбирай маршрут, быстро реагируй и делай так, чтобы каждое движение имело значение — или начинай сначала.\n\nИССЛЕДУЙ. СОБИРАЙ. ОТКРЫВАЙ.\n\nДостичь конца — это лишь часть испытания.\n\nКаждый уровень скрывает что-то. Ищите монеты, находите бонусы и улучшения, отправляйтесь на поиски секретов и исследуйте каждый уголок, чтобы обнаружить то, что вы пропустили. Сколько вы сможете найти?\n\nТАИНСТВЕННАЯ ИСТОРИЯ ГЛАЗАМИ СОБАКИ\n\nЧто-то произошло. Но что именно?\n\nПроходите уровни, чтобы постепенно раскрывать фрагменты загадочной истории. Узнайте больше о жизни собаки, о людях, связанных с ней, и о странном путешествии, разворачивающемся на фоне вашего приключения.\n\nЧЕРНО-БЕЛЫЙ МИР\n\nПоразительный монохромный мир, вдохновленный сырой энергией панк-афиш 1980-х и 1990-х годов.\n\nЧеткие силуэты, резкие контрасты и самобытный визуальный стиль оживляют этот странный мир.",
   "description_short": "Я создал игру про свою собаку.",
   "genres": [
@@ -11,21 +11,21 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 737,
+  "price_rub": 644,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/73db28ecc406d37fe9eee8b757e6b0a22a079c4f/ss_73db28ecc406d37fe9eee8b757e6b0a22a079c4f.1920x1080.jpg?t=1797143525",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/a4b6044e3e3d56c8f262db5287cfd0c99b96debd/ss_a4b6044e3e3d56c8f262db5287cfd0c99b96debd.1920x1080.jpg?t=1797143525",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/3e93cae4501c0a218f0011e96065d1bde1896d97/ss_3e93cae4501c0a218f0011e96065d1bde1896d97.1920x1080.jpg?t=1797143525",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/3a41ad12cdcdd1e41bd408e228be6062bc75fb39/ss_3a41ad12cdcdd1e41bd408e228be6062bc75fb39.1920x1080.jpg?t=1797143525",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/e2ba10eb76561aba3b1e636f97b5a2c8fd64c012/ss_e2ba10eb76561aba3b1e636f97b5a2c8fd64c012.1920x1080.jpg?t=1797143525",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/c3c25094c2e6af152a1daece8bfde46c74f46653/ss_c3c25094c2e6af152a1daece8bfde46c74f46653.1920x1080.jpg?t=1797143525",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/5ebe517d142ca2ed561ee8502dc5d045afd3e49e/ss_5ebe517d142ca2ed561ee8502dc5d045afd3e49e.1920x1080.jpg?t=1797143525",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/74e4a645ca641f898dae0687ec1d18c228eac4a7/ss_74e4a645ca641f898dae0687ec1d18c228eac4a7.1920x1080.jpg?t=1797143525"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/aab7909f6304359dabc9bff4c651127165a9d768/ss_aab7909f6304359dabc9bff4c651127165a9d768.1920x1080.jpg?t=1797424028",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/a4b6044e3e3d56c8f262db5287cfd0c99b96debd/ss_a4b6044e3e3d56c8f262db5287cfd0c99b96debd.1920x1080.jpg?t=1797424028",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/3620d88d14dd797da1dc4ecb0fdeffc105416b1f/ss_3620d88d14dd797da1dc4ecb0fdeffc105416b1f.1920x1080.jpg?t=1797424028",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/24ec212f8ef4bdffa5b49380aa678bf695efa0bd/ss_24ec212f8ef4bdffa5b49380aa678bf695efa0bd.1920x1080.jpg?t=1797424028",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/3362b8a44585715a8f921b8147ea439f589b50b0/ss_3362b8a44585715a8f921b8147ea439f589b50b0.1920x1080.jpg?t=1797424028",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/5c6f1094e24cae85bb44e25b8375a80bd1785c2b/ss_5c6f1094e24cae85bb44e25b8375a80bd1785c2b.1920x1080.jpg?t=1797424028",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/c3c25094c2e6af152a1daece8bfde46c74f46653/ss_c3c25094c2e6af152a1daece8bfde46c74f46653.1920x1080.jpg?t=1797424028",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/e623668c99773b6303270867b72c038ddc2fc334/ss_e623668c99773b6303270867b72c038ddc2fc334.1920x1080.jpg?t=1797424028"
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-15T00:04:15Z"
+  "updated_at": "2026-12-19T11:47:30Z"
 }
