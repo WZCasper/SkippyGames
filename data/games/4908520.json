@@ -1,31 +1,31 @@
 {
   "id": 4908520,
   "title": "Circulo",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1788549820",
-  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/290ed01725cf734c446bd702bca3d3056f4cbb7f/page_bg_raw.jpg?t=1788549820",
-  "description": "Circulo — это динамичная 2D-игра на выживание на арене, построенная на геометрическом хаосе. Вы управляете маленьким кругом, оказавшимся на постоянно усложняющемся поле боя, где волны враждебных фигур непрерывно наступают со всех сторон. Ваша цель проста: продержаться как можно дольше, уничтожать противников и приспосабливаться к растущей сложности.\n\nКаждый забег основан на развитии персонажа. Побеждённые враги оставляют ресурсы, позволяющие усиливать героя, улучшать основные характеристики и открывать новые боевые возможности. Различные типы снарядов, пассивные улучшения и специализированные способности позволяют создавать собственный стиль игры — делая упор на урон, мобильность, выживаемость или автоматические атаки.\n\nЧем дольше вы выживаете, тем более непредсказуемой становится арена. Усиленные варианты врагов, боссы, контрольные точки и случайные события постоянно меняют темп игры и заставляют быстро реагировать. Circulo сочетает простое управление с постепенно расширяющимися механиками, создавая короткие и напряжённые забеги, которые поощряют эксперименты и новые попытки продвинуться ещё дальше.",
-  "description_short": "Динамичная 2D-игра на выживание на арене, построенная на геометрическом хаосе.",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/052ced648f5644cf91559a054ef7f51906487ec7/header.jpg?t=1797537842",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/290ed01725cf734c446bd702bca3d3056f4cbb7f/page_bg_raw.jpg?t=1797537842",
+  "description": "Вы управляете маленьким кругом. Здоровья почти не осталось, а со всех сторон надвигаются треугольники. В Circulo на каждый выстрел тратится здоровье. Пробьёте себе дорогу огнём или проскользнёте между врагами, чтобы сберечь силы для битвы с боссом?\n\nЧетыре способа выжить• Одиночная игра — Уворачивайтесь от фигур, уничтожайте врагов и проверьте, как далеко вы сможете зайти в одиночку.\n\n• Локальная совместная игра — Сражайтесь на одной арене за одним ПК. Прикрывайте напарника, пока он собирает самоцветы, а затем вместе дайте бой боссу.\n\n• Локальный PvP · Last Survivor — Играйте одновременно за одним ПК, каждый на своей арене. Побеждает тот, кто продержится дольше всех.\n\n• Совместная игра по сети — Войдите в открытое лобби или создайте своё для команды до 4 человек. Пригласите друзей через Steam и обсудите тактику в чате лобби.\n\nУлучшения сохраняются при смене режимаТратьте самоцветы, собранные в любом режиме, на постоянные улучшения. Повышайте скорость или урон, открывайте новые формы и выбирайте спутника. Испытайте сборку в одиночку, а затем с тем же профилем отправляйтесь в бой вместе с друзьями.\n\nКогда вся арена охотится за вамиИз-за случайных событий арена может сузиться, а все враги — броситься в погоню за одним игроком. Если целью стали вы, не останавливайтесь. Если под удар попал товарищ, расчистите ему путь к отступлению.\n\nЗначок профиля показывает наивысшую контрольную точку, до которой вы добрались. В таблицах лидеров Steam можно сравнить результаты по уровню сложности и числу игроков.",
+  "description_short": "В Circulo каждый выстрел отнимает часть здоровья. В этом двумерном шутере с видом сверху вы сражаетесь с волнами геометрических фигур в одиночку или в команде до 4 человек по сети. За одним ПК можно играть вместе или друг против друга. Улучшения сохраняются во всех режимах.",
   "genres": [
     "Экшен"
   ],
   "platforms": [
     "PC"
   ],
-  "price_rub": 738,
+  "price_rub": 620,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "fvNTDfFwD3Q",
+  "trailer_youtube_id": null,
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/9052bd47600f7ff2e9efe4848c3eabcbb61368df/ss_9052bd47600f7ff2e9efe4848c3eabcbb61368df.1920x1080.jpg?t=1788549820",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/77e007b3d8b4ff415f2627a34199ef5c21d37530/ss_77e007b3d8b4ff415f2627a34199ef5c21d37530.1920x1080.jpg?t=1788549820",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/02a45a5bc5309d31726b45649d01bf12bc94e0ca/ss_02a45a5bc5309d31726b45649d01bf12bc94e0ca.1920x1080.jpg?t=1788549820",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/8143cda8b242fc9bd4e6812cdbf19ef29d3a7018/ss_8143cda8b242fc9bd4e6812cdbf19ef29d3a7018.1920x1080.jpg?t=1788549820",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/64416c91f53001c9c75eb149789d0d885e20f195/ss_64416c91f53001c9c75eb149789d0d885e20f195.1920x1080.jpg?t=1788549820",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/1f823932cd974c6446c03e625122ba46d298c0ae/ss_1f823932cd974c6446c03e625122ba46d298c0ae.1920x1080.jpg?t=1788549820",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/912ccdd291ebc22599130da8c2c01cab826847c7/ss_912ccdd291ebc22599130da8c2c01cab826847c7.1920x1080.jpg?t=1788549820",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/a96be3736313c1a0c074f9b612ef19e99932fce8/ss_a96be3736313c1a0c074f9b612ef19e99932fce8.1920x1080.jpg?t=1788549820"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/9052bd47600f7ff2e9efe4848c3eabcbb61368df/ss_9052bd47600f7ff2e9efe4848c3eabcbb61368df.1920x1080.jpg?t=1797537842",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/77e007b3d8b4ff415f2627a34199ef5c21d37530/ss_77e007b3d8b4ff415f2627a34199ef5c21d37530.1920x1080.jpg?t=1797537842",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/02a45a5bc5309d31726b45649d01bf12bc94e0ca/ss_02a45a5bc5309d31726b45649d01bf12bc94e0ca.1920x1080.jpg?t=1797537842",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/8143cda8b242fc9bd4e6812cdbf19ef29d3a7018/ss_8143cda8b242fc9bd4e6812cdbf19ef29d3a7018.1920x1080.jpg?t=1797537842",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/64416c91f53001c9c75eb149789d0d885e20f195/ss_64416c91f53001c9c75eb149789d0d885e20f195.1920x1080.jpg?t=1797537842",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/1f823932cd974c6446c03e625122ba46d298c0ae/ss_1f823932cd974c6446c03e625122ba46d298c0ae.1920x1080.jpg?t=1797537842",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/912ccdd291ebc22599130da8c2c01cab826847c7/ss_912ccdd291ebc22599130da8c2c01cab826847c7.1920x1080.jpg?t=1797537842",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908520/a96be3736313c1a0c074f9b612ef19e99932fce8/ss_a96be3736313c1a0c074f9b612ef19e99932fce8.1920x1080.jpg?t=1797537842"
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-15T17:17:19Z"
+  "updated_at": "2026-12-19T16:41:37Z"
 }
