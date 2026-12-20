@@ -29,7 +29,14 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981880/3bfad57f0a1a439951030a8c61f3b3ae3ac1d394/ss_3bfad57f0a1a439951030a8c61f3b3ae3ac1d394.1920x1080.jpg?t=1789332331",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2981880/f9f7e414f2d2fcd27e5a49ae0ab7ec9ce1f796b3/ss_f9f7e414f2d2fcd27e5a49ae0ab7ec9ce1f796b3.1920x1080.jpg?t=1789332331"
   ],
-  "upsells": [],
+  "upsells": [
+    {
+      "id": 4615860,
+      "name": "KadoHunter - Supporter Bundle",
+      "price_rub": 740,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4615860/93def2d4f2feef7d1aff4443c5c5cabc9ec9ca3f/header.jpg?t=1777799660"
+    }
+  ],
   "source": "steam",
-  "updated_at": "2026-12-15T18:09:37Z"
+  "updated_at": "2026-12-20T02:42:12Z"
 }
