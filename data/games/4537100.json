@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 738,
+  "price_rub": 679,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "9R5XRVzqTR4",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4537100/6a3874f0dfa4f2ca1cfcc344738cf1e4894c66c3/ss_6a3874f0dfa4f2ca1cfcc344738cf1e4894c66c3.1920x1080.jpg?t=1792103074",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4537100/5d704603157ecc30fb9a7a5b1a9237acb0c7222b/ss_5d704603157ecc30fb9a7a5b1a9237acb0c7222b.1920x1080.jpg?t=1792103074",
@@ -28,10 +28,10 @@
     {
       "id": 5447300,
       "name": "diffiCULT - Supporter Pack",
-      "price_rub": 622,
+      "price_rub": 623,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5447300/dea5b0e4f4f3c77855558f74836e8b5635c87d12/header.jpg?t=1797355302"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-16T08:28:47Z"
+  "updated_at": "2026-12-20T11:17:57Z"
 }

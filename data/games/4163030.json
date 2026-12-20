@@ -11,7 +11,7 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 811,
+  "price_rub": 734,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
@@ -24,7 +24,26 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163030/1a45c82b1578d52640257a5ad8d542fad5aeb07f/ss_1a45c82b1578d52640257a5ad8d542fad5aeb07f.1920x1080.jpg?t=1792499672",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4163030/24b983160f62842681815a844afa67db8077a3cb/ss_24b983160f62842681815a844afa67db8077a3cb.1920x1080.jpg?t=1792499672"
   ],
-  "upsells": [],
+  "upsells": [
+    {
+      "id": 4887870,
+      "name": "Cat Chess - Supporter Cat",
+      "price_rub": 625,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887870/69dcdfe04c22b7f439ba0aaf09607aa7e622a630/header.jpg?t=1784041762"
+    },
+    {
+      "id": 4912310,
+      "name": "Cat Chess - Royal Cat (Deluxe Digital Edition)",
+      "price_rub": 716,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912310/69dcdfe04c22b7f439ba0aaf09607aa7e622a630/header.jpg?t=1784041782"
+    },
+    {
+      "id": 5348990,
+      "name": "Cat Chess - Samurai Cats",
+      "price_rub": 625,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5348990/20c4d944cbe1e07e0fb0ba64950b96b453fd8923/header.jpg?t=1792426465"
+    }
+  ],
   "source": "steam",
-  "updated_at": "2026-12-16T09:06:04Z"
+  "updated_at": "2026-12-20T11:24:01Z"
 }
