@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:34:07Z",
+  "generated_at": "2026-12-22T00:46:16Z",
   "uah_to_rub_rate": 1.840958,
   "markup_rub": 500,
   "target_catalog_size": 10000,
@@ -405,7 +405,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 757,
+      "price_rub": 758,
       "is_free": false
     },
     {
@@ -444,7 +444,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 681,
+      "price_rub": 680,
       "is_free": false
     },
     {
@@ -1136,7 +1136,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 659,
+      "price_rub": 658,
       "is_free": false
     },
     {
@@ -2050,7 +2050,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 787,
       "is_free": false
     },
     {
@@ -3627,7 +3627,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1007,
+      "price_rub": 1006,
       "is_free": false
     },
     {
@@ -3913,7 +3913,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1311,
+      "price_rub": 1310,
       "is_free": false
     },
     {
@@ -5807,7 +5807,10 @@
       "title": "Droned",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1712720/capsule_616x353.jpg",
       "genres": [
-        "Экшен"
+        "Экшен",
+        "Казуальные игры",
+        "MOBA",
+        "Шутеры от первого лица (FPS)"
       ],
       "platforms": [
         "PC"
@@ -6258,7 +6261,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 787,
       "is_free": false
     },
     {
@@ -7484,7 +7487,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 900,
+      "price_rub": 899,
       "is_free": false
     },
     {
@@ -8472,7 +8475,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2157,
+      "price_rub": 2155,
       "is_free": false
     },
     {
@@ -8695,7 +8698,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 952,
+      "price_rub": 951,
       "is_free": false
     },
     {
@@ -8916,7 +8919,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 611,
+      "price_rub": 610,
       "is_free": false
     },
     {
@@ -9939,7 +9942,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1042,
+      "price_rub": 1041,
       "is_free": false
     },
     {
@@ -10420,7 +10423,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1825,
+      "price_rub": 1824,
       "is_free": false
     },
     {
@@ -11609,7 +11612,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 891,
+      "price_rub": 890,
       "is_free": false
     },
     {
@@ -11687,7 +11690,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 775,
+      "price_rub": 774,
       "is_free": false
     },
     {
@@ -14209,7 +14212,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1237,
+      "price_rub": 1236,
       "is_free": false
     },
     {
@@ -14291,7 +14294,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 740,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -15342,7 +15345,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 692,
+      "price_rub": 691,
       "is_free": false
     },
     {
@@ -16627,7 +16630,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 775,
+      "price_rub": 774,
       "is_free": false
     },
     {
@@ -16901,7 +16904,7 @@
     {
       "id": 4960260,
       "title": "Sealed",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960260/e2bcfbd95d4f85fee2521bcf9d324df0559b550c/header.jpg?t=1788630706",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4960260/e2bcfbd95d4f85fee2521bcf9d324df0559b550c/header.jpg?t=1797642865",
       "genres": [
         "Экшен"
       ],
@@ -17589,7 +17592,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 692,
+      "price_rub": 691,
       "is_free": false
     },
     {
@@ -17693,7 +17696,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 810,
+      "price_rub": 809,
       "is_free": false
     },
     {
@@ -17771,7 +17774,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 924,
+      "price_rub": 923,
       "is_free": false
     },
     {
@@ -17865,7 +17868,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 692,
+      "price_rub": 691,
       "is_free": false
     },
     {
@@ -18635,7 +18638,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 692,
+      "price_rub": 691,
       "is_free": false
     },
     {
@@ -19483,7 +19486,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 845,
+      "price_rub": 844,
       "is_free": false
     },
     {
@@ -19799,7 +19802,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 882,
+      "price_rub": 881,
       "is_free": false
     },
     {
@@ -19838,7 +19841,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 740,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -19903,7 +19906,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1145,
+      "price_rub": 1144,
       "is_free": false
     },
     {
@@ -20173,7 +20176,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 729,
+      "price_rub": 728,
       "is_free": false
     },
     {
@@ -21002,7 +21005,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 740,
+      "price_rub": 739,
       "is_free": false
     },
     {
@@ -21306,7 +21309,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 740,
+      "price_rub": 739,
       "is_free": false
     },
     {

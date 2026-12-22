@@ -6,7 +6,10 @@
   "description": "Droned is a small project by a single dev to revive some old school action. Compete in AI league, take on the trials or battle it out in arena with your friends. \n\nThe game reward progression by collecting new drones, weapons & utilities that compliments your play style.\n\nAI LEAGUEBuild your ultimate drone team and take on AI-controlled squads based on real player loadouts. Climb the leaderboard and defend your rank in this solo competitive mode.\n\nTRIALSA high intense co-op mode—a gauntlet of brutal combat scenarios designed to push your tactical mastery to the edge. Bring your best drone, a trusted ally, and a high-level Codex if you hope to survive. Do you have what it takes to conquer them all?\n\nARENACompete in intense Deathmatch and Team Deathmatch modes against real players or bots in fast-paced, high-stakes combat. Victory goes to the last drone standing—or the team with the sharpest tactics and deadliest aim.\n\n \n\nCUSTOMIZATION AND LOADOUTCustomize your drones with a growing collection of weapons & utilities.",
   "description_short": "Droned is a small project by a single dev to revive some old school action. Compete in AI league, take on the trials or battle it out in arena with your friends.",
   "genres": [
-    "Экшен"
+    "Экшен",
+    "Казуальные игры",
+    "MOBA",
+    "Шутеры от первого лица (FPS)"
   ],
   "platforms": [
     "PC"
@@ -24,5 +27,5 @@
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-18T03:40:14Z"
+  "updated_at": "2026-12-22T00:45:13Z"
 }
