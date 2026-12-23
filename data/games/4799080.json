@@ -1,8 +1,8 @@
 {
   "id": 4799080,
   "title": "Hakoniwa Base Ball",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/96fa92b64fdc907f9654e5daa7ff5efa8c79efd1/header.jpg?t=1797142756",
-  "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4799080?t=1797142756",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/96fa92b64fdc907f9654e5daa7ff5efa8c79efd1/header.jpg?t=1797740065",
+  "hero": "https://store.akamai.steamstatic.com/images/storepagebackground/app/4799080?t=1797740065",
   "description": "You run the front office. Who you sign, who you play, who you let go: those calls shape your team for years to come. Every club and player is fictional. The game follows the style of Japanese pro baseball and is ready to play from the start.\n\nThe free demo covers one full season, through the end of the first offseason. Your save carries over to the full game.\n\nWho to Sign, Who to Let Go\n\nA draft prospect's ratings are only your scouts' estimates. The more you scout, the surer they get, but if other clubs name the same player on draft day, it comes down to a lottery. In the offseason you negotiate salaries with each player's numbers on the table, and decide one by one who stays and who goes on a limited budget. You can also open an \"Overseas Academy\" and develop raw talent of your own.\n\nManage in 3D, or Just See the Results\n\nWatch pitch by pitch in a broadcast-style view, and call for a pinch hitter or a reliever when the game is on the line. Games you'd rather not watch can be simmed in bulk to the end of the month or the season. Leave the lineup, the in-game calls and the business side to the game if you like, and decide only what you care about.\n\nWAR and FIP, Right in the Stats Table\n\nAlongside batting average and ERA, the stats tables list WAR, wRC+, FIP, UZR and more. Click a column header to sort, and read what each stat means right there. Find the players whose value doesn't show in their batting average, and put that to use in your lineups, trades and contract talks.\n\nA Town of Your Own Grows Around the Ballpark\n\nFill the lots around your ballpark with homes, shops and schools. As more people move in, more of them come to the ballpark. Over the years, land that was mostly empty lots turns into a town lined with tall buildings. Walk its streets in 3D, or fly a drone and see it from above. Win the championship, and a parade carries your players through the town you built.\n\nPlayers Retire, but Their Records Remain\n\nPlayers grow, decline and eventually retire. Send off those who carried your team for years with a retirement game and a ceremony. The all-time records and the player directory fill up with a baseball history that exists only in your world.\n\nMake the Clubs and the League Your Own\n\nUniforms, ballparks and player data can all be edited in the game. Choose a Japanese, American, Korean or Taiwanese league format, or build your own with up to 30 clubs. You can also share mods through Steam Workshop.\n\nFrom the DeveloperI make this game on my own. Both the 3D matches and the town building were added in updates after launch. I'll keep going, listening to the people who play.",
   "description_short": "A front office sim modeled on Japanese pro baseball. Build your roster through the draft, free agency, trades and contract talks, then manage games in 3D or skip to the results. No batting or pitching controls. Players grow, retire and leave records behind, and a town grows around your ballpark.",
   "genres": [
@@ -11,28 +11,28 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 797,
+  "price_rub": 794,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
   "screenshots": [
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/30f24a2725c288e15869ad594ecc87e7a91a2ff2/ss_30f24a2725c288e15869ad594ecc87e7a91a2ff2.1920x1080.jpg?t=1797142756",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/898bcffce7f03e108753765e829eca067ed51f61/ss_898bcffce7f03e108753765e829eca067ed51f61.1920x1080.jpg?t=1797142756",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/2f705f5238c739dd9df2248cd89e979f7fbf412b/ss_2f705f5238c739dd9df2248cd89e979f7fbf412b.1920x1080.jpg?t=1797142756",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/b519f57539fdb96e74de9094dbf55b8555e91a0e/ss_b519f57539fdb96e74de9094dbf55b8555e91a0e.1920x1080.jpg?t=1797142756",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/e6726c75eac1a9ebb2c83edcf5025e177f1fe62d/ss_e6726c75eac1a9ebb2c83edcf5025e177f1fe62d.1920x1080.jpg?t=1797142756",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/974b87376d0d5bab07dbca615e878b492416509e/ss_974b87376d0d5bab07dbca615e878b492416509e.1920x1080.jpg?t=1797142756",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/2b657f769ef77f8b04a2ee51d9063f417ec9528c/ss_2b657f769ef77f8b04a2ee51d9063f417ec9528c.1920x1080.jpg?t=1797142756",
-    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/f914d6e1d08763697a23ef33524633aadcaf7a29/ss_f914d6e1d08763697a23ef33524633aadcaf7a29.1920x1080.jpg?t=1797142756"
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/30f24a2725c288e15869ad594ecc87e7a91a2ff2/ss_30f24a2725c288e15869ad594ecc87e7a91a2ff2.1920x1080.jpg?t=1797740065",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/898bcffce7f03e108753765e829eca067ed51f61/ss_898bcffce7f03e108753765e829eca067ed51f61.1920x1080.jpg?t=1797740065",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/2f705f5238c739dd9df2248cd89e979f7fbf412b/ss_2f705f5238c739dd9df2248cd89e979f7fbf412b.1920x1080.jpg?t=1797740065",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/b519f57539fdb96e74de9094dbf55b8555e91a0e/ss_b519f57539fdb96e74de9094dbf55b8555e91a0e.1920x1080.jpg?t=1797740065",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/e6726c75eac1a9ebb2c83edcf5025e177f1fe62d/ss_e6726c75eac1a9ebb2c83edcf5025e177f1fe62d.1920x1080.jpg?t=1797740065",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/974b87376d0d5bab07dbca615e878b492416509e/ss_974b87376d0d5bab07dbca615e878b492416509e.1920x1080.jpg?t=1797740065",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/2b657f769ef77f8b04a2ee51d9063f417ec9528c/ss_2b657f769ef77f8b04a2ee51d9063f417ec9528c.1920x1080.jpg?t=1797740065",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/f914d6e1d08763697a23ef33524633aadcaf7a29/ss_f914d6e1d08763697a23ef33524633aadcaf7a29.1920x1080.jpg?t=1797740065"
   ],
   "upsells": [
     {
       "id": 5338860,
       "name": "Hakoniwa Base Ball - High School Mode",
-      "price_rub": 782,
+      "price_rub": 780,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5338860/bef14c7384567e8cd0a8ab1125c98e3713ec5676/header.jpg?t=1797514131"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-19T11:48:33Z"
+  "updated_at": "2026-12-23T13:31:32Z"
 }
