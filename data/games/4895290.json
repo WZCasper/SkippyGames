@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 625,
+  "price_rub": 624,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "uKe338xtQHI",
+  "trailer_youtube_id": null,
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895290/0ccdbb9b0de178defa4cf6b9c34f460b2fe7bacb/ss_0ccdbb9b0de178defa4cf6b9c34f460b2fe7bacb.1920x1080.jpg?t=1795032190",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895290/61c2193ae38174a33c9db1c97f5061c4075518b9/ss_61c2193ae38174a33c9db1c97f5061c4075518b9.1920x1080.jpg?t=1795032190",
@@ -22,14 +22,7 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895290/0c57b8eff918de3edf8035fa13e995495fd8e9a5/ss_0c57b8eff918de3edf8035fa13e995495fd8e9a5.1920x1080.jpg?t=1795032190",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895290/48f6872dfe07dc78e1ed0cc5ed6202d39b50b130/ss_48f6872dfe07dc78e1ed0cc5ed6202d39b50b130.1920x1080.jpg?t=1795032190"
   ],
-  "upsells": [
-    {
-      "id": 4898200,
-      "name": "Hex Clash - The Verdant Conquest",
-      "price_rub": 684,
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898200/f9f1f511de8289fd22ab96525127110575f6d314/header.jpg?t=1795098571"
-    }
-  ],
+  "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-20T11:22:36Z"
+  "updated_at": "2026-12-24T13:46:24Z"
 }
