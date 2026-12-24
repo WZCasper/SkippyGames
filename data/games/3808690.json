@@ -11,7 +11,7 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 774,
+  "price_rub": 773,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
@@ -25,7 +25,14 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/77006bb90bdf63764551a5923a6ddd28d7ce53b0/ss_77006bb90bdf63764551a5923a6ddd28d7ce53b0.1920x1080.jpg?t=1797410267",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/11820e53875ebec2899483993a94b85a0cfe905e/ss_11820e53875ebec2899483993a94b85a0cfe905e.1920x1080.jpg?t=1797410267"
   ],
-  "upsells": [],
+  "upsells": [
+    {
+      "id": 4814930,
+      "name": "Pathogenic - Artbook & Soundtrack",
+      "price_rub": 752,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4814930/2daee656d630b5b29fad4f3838c8a5d5a4b62371/header.jpg?t=1790018646"
+    }
+  ],
   "source": "steam",
-  "updated_at": "2026-12-19T17:01:40Z"
+  "updated_at": "2026-12-24T03:53:49Z"
 }

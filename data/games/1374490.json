@@ -1,7 +1,7 @@
 {
   "id": 1374490,
   "title": "RuneScape: Dragonwilds",
-  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/247639e2b2512f68a0f9b456145b1dd89020f5f4/header_alt_assets_5.jpg?t=1796724404",
+  "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/3e27915a647dbf05e17f2ff98d33c9a0765da539/header.jpg?t=1796724404",
   "hero": "https://cdn.cloudflare.steamstatic.com/steam/apps/1374490/library_hero.jpg",
   "description": "Embark on quests, level your skills and explore a beautiful hand-crafted world.\n\nThis all-new adventure blends high-fantasy and iconic RuneScape lore on a brand new continent. RPG systems reward you with unique abilities and spells as you progress through each skill. Battle legendary RuneScape creatures like Zogres, challenge Black Knights and the entirely new and fearsome Garou, all set to a sweeping soundtrack of reorchestrated RuneScape classics and hours of brand new music.\n\nLocate them, throw down the gauntlet and carve your path to the Dragon Queen herself.\n\nYour progress will be under constant threat from the looming shadow of the Dragons, as you arm yourself and prepare to rise to face them. Follow the trail of destruction and uncover the mysteries of the continent to learn not just how to confront the dragons, but how to overcome them. Prepare potions, craft gear and push yourself to do battle with the most powerful force on the continent.\n\nThe smart money's on the dragon. But we do love an underdog!\n\nSummon a spectral axe to fell trees in an instant! Blink away from danger in a cloud of magic. Turn bones into... peaches?\n\nThe Anima-rich landscape of Ashenfall offers you a power unlike any other. Conjure a tornado of fish from a lake! Explode ore veins with a snap of your fingers! Journey through the vibrant regions of Ashenfall, discover why wild magic spills from the fractured lands and harness that power to survive!\n\nLike all RuneScape games, community is at the heart of everything we do.\n\nWe've shaped our entire roadmap based on player feedback, leading us to launch dedicated servers earlier than planned, introduce new combat and new quest content. Working together we're continuing to develop RuneScape: Dragonwilds. Whether you're adventuring with friends or going it alone, every opinion matters, and it's up to you to help us shape the future of our game.",
   "description_short": "On RuneScape's forgotten continent of Ashenfall, dragons have awoken. Gather, build, skill and craft in this co-operative survival adventure. Only by mastering survival and uncovering ancient secrets can you hope to face the ferocious Dragon Queen.",
@@ -14,7 +14,7 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 1532,
+  "price_rub": 1525,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
@@ -32,16 +32,16 @@
     {
       "id": 5515200,
       "name": "RuneScape: Dragonwilds - Timeless Treasures Collector’s Pack",
-      "price_rub": 988,
+      "price_rub": 985,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515200/c747d042d9353561735a3d8d0f40fce59e738453/header.jpg?t=1796724020"
     },
     {
       "id": 4908050,
       "name": "RuneScape: Dragonwilds - Deluxe Edition Upgrade",
-      "price_rub": 865,
+      "price_rub": 862,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908050/388802372e3832d98950b62287d77783715c5488/header.jpg?t=1789567516"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-19T20:41:10Z"
+  "updated_at": "2026-12-24T03:57:01Z"
 }
