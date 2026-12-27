@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:07:58Z",
+  "generated_at": "2026-12-27T22:32:02Z",
   "uah_to_rub_rate": 1.833684,
   "markup_rub": 500,
   "target_catalog_size": 10000,
@@ -327,7 +327,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 767,
+      "price_rub": 768,
       "is_free": false
     },
     {
@@ -366,7 +366,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 569,
+      "price_rub": 570,
       "is_free": false
     },
     {
@@ -640,7 +640,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1039,
+      "price_rub": 1041,
       "is_free": false
     },
     {
@@ -959,7 +959,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 677,
+      "price_rub": 678,
       "is_free": false
     },
     {
@@ -2120,7 +2120,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 783,
+      "price_rub": 784,
       "is_free": false
     },
     {
@@ -2242,7 +2242,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 856,
+      "price_rub": 858,
       "is_free": false
     },
     {
@@ -2866,7 +2866,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 811,
+      "price_rub": 812,
       "is_free": false
     },
     {
@@ -3315,7 +3315,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1059,
+      "price_rub": 1061,
       "is_free": false
     },
     {
@@ -3991,7 +3991,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 591,
+      "price_rub": 592,
       "is_free": false
     },
     {
@@ -4141,7 +4141,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1207,
+      "price_rub": 1210,
       "is_free": false
     },
     {
@@ -4328,7 +4328,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 736,
+      "price_rub": 737,
       "is_free": false
     },
     {
@@ -4956,14 +4956,14 @@
     {
       "id": 4772840,
       "title": "Deep Reach",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772840/340a4865298d676b813cc3e9b4c0489dbcae1065/header.jpg?t=1784389361",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772840/340a4865298d676b813cc3e9b4c0489dbcae1065/header.jpg?t=1798280713",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 558,
+      "price_rub": 559,
       "is_free": false
     },
     {
@@ -5069,7 +5069,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1184,
+      "price_rub": 1186,
       "is_free": false
     },
     {
@@ -5322,7 +5322,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 690,
+      "price_rub": 691,
       "is_free": false
     },
     {
@@ -5419,7 +5419,7 @@
     {
       "id": 3428870,
       "title": "Disconnect 2",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/61da44fe1fd92362649a3f57331a056d327a4c64/header.jpg?t=1797743422",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3428870/61da44fe1fd92362649a3f57331a056d327a4c64/header.jpg?t=1798258001",
       "genres": [
         "Экшен"
       ],
@@ -5972,7 +5972,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 880,
+      "price_rub": 881,
       "is_free": false
     },
     {
@@ -6312,7 +6312,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 635,
+      "price_rub": 636,
       "is_free": false
     },
     {
@@ -7981,7 +7981,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 686,
+      "price_rub": 687,
       "is_free": false
     },
     {
@@ -8058,7 +8058,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 878,
+      "price_rub": 880,
       "is_free": false
     },
     {
@@ -8179,7 +8179,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1503,
+      "price_rub": 1507,
       "is_free": false
     },
     {
@@ -8567,20 +8567,20 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1004,
+      "price_rub": 1006,
       "is_free": false
     },
     {
       "id": 4799080,
       "title": "Hakoniwa Base Ball",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/96fa92b64fdc907f9654e5daa7ff5efa8c79efd1/header.jpg?t=1797740065",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799080/96fa92b64fdc907f9654e5daa7ff5efa8c79efd1/header.jpg?t=1798360077",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 794,
+      "price_rub": 795,
       "is_free": false
     },
     {
@@ -8684,7 +8684,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 811,
+      "price_rub": 812,
       "is_free": false
     },
     {
@@ -9494,7 +9494,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 897,
+      "price_rub": 898,
       "is_free": false
     },
     {
@@ -9572,7 +9572,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 772,
+      "price_rub": 773,
       "is_free": false
     },
     {
@@ -9689,7 +9689,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 778,
+      "price_rub": 779,
       "is_free": false
     },
     {
@@ -9783,7 +9783,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 909,
+      "price_rub": 911,
       "is_free": false
     },
     {
@@ -10019,7 +10019,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 670,
+      "price_rub": 671,
       "is_free": false
     },
     {
@@ -10192,7 +10192,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 864,
+      "price_rub": 865,
       "is_free": false
     },
     {
@@ -10647,7 +10647,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1375,
+      "price_rub": 1378,
       "is_free": false
     },
     {
@@ -10803,7 +10803,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2582,
+      "price_rub": 2589,
       "is_free": false
     },
     {
@@ -11377,7 +11377,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 717,
+      "price_rub": 718,
       "is_free": false
     },
     {
@@ -11533,7 +11533,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 717,
+      "price_rub": 718,
       "is_free": false
     },
     {
@@ -11745,7 +11745,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1339,
+      "price_rub": 1342,
       "is_free": false
     },
     {
@@ -11771,7 +11771,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 670,
+      "price_rub": 671,
       "is_free": false
     },
     {
@@ -11995,7 +11995,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1522,
+      "price_rub": 1525,
       "is_free": false
     },
     {
@@ -12013,7 +12013,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1595,
+      "price_rub": 1598,
       "is_free": false
     },
     {
@@ -12260,7 +12260,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 787,
+      "price_rub": 788,
       "is_free": false
     },
     {
@@ -14014,7 +14014,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 975,
+      "price_rub": 977,
       "is_free": false
     },
     {
@@ -14198,7 +14198,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 666,
+      "price_rub": 667,
       "is_free": false
     },
     {
@@ -14345,7 +14345,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1432,
+      "price_rub": 1435,
       "is_free": false
     },
     {
@@ -14898,7 +14898,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 878,
+      "price_rub": 880,
       "is_free": false
     },
     {
@@ -15705,14 +15705,14 @@
     {
       "id": 3812600,
       "title": "ReStory: Chill Electronics Repairs",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/e99dc0e496e4e39fc6f80053ddfd4d5e38fc0125/header.jpg?t=1795697370",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3812600/458d7e37b6b8b644098bfe758b1f4eb9183cb4db/header_alt_assets_7.jpg?t=1798045202",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 909,
+      "price_rub": 911,
       "is_free": false
     },
     {
@@ -15914,7 +15914,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 670,
+      "price_rub": 671,
       "is_free": false
     },
     {
@@ -16832,7 +16832,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1067,
+      "price_rub": 1068,
       "is_free": false
     },
     {
@@ -17186,14 +17186,14 @@
     {
       "id": 4851520,
       "title": "ShapesFoundry",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/77fa42ef103b4d2a6a1aeb0f15bd71ef89fe695c/header.jpg?t=1783689068",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4851520/2bd7c7843a7e32ad4dfbd55f51e2471a14f3e426/header.jpg?t=1798365213",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 1469,
+      "price_rub": 1472,
       "is_free": false
     },
     {
@@ -18004,7 +18004,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 560,
+      "price_rub": 561,
       "is_free": false
     },
     {
@@ -18214,7 +18214,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 855,
+      "price_rub": 856,
       "is_free": false
     },
     {
@@ -18407,7 +18407,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 666,
+      "price_rub": 667,
       "is_free": false
     },
     {
@@ -18594,7 +18594,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1028,
+      "price_rub": 1030,
       "is_free": false
     },
     {
@@ -19210,7 +19210,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 849,
+      "price_rub": 850,
       "is_free": false
     },
     {
@@ -19515,7 +19515,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 666,
+      "price_rub": 667,
       "is_free": false
     },
     {
@@ -19888,7 +19888,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1567,
+      "price_rub": 1571,
       "is_free": false
     },
     {
@@ -20683,7 +20683,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 794,
+      "price_rub": 795,
       "is_free": false
     },
     {
@@ -21460,7 +21460,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 787,
+      "price_rub": 788,
       "is_free": false
     },
     {
@@ -21718,7 +21718,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 666,
+      "price_rub": 667,
       "is_free": false
     },
     {
@@ -22151,7 +22151,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 646,
+      "price_rub": 647,
       "is_free": false
     },
     {
@@ -22190,7 +22190,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 798,
+      "price_rub": 799,
       "is_free": false
     },
     {
@@ -22682,7 +22682,7 @@
     {
       "id": 4563880,
       "title": "walk",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563880/d7186f52ff41c641171bc2d936598ea8acc4db10/header.jpg?t=1797059235",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563880/d7186f52ff41c641171bc2d936598ea8acc4db10/header.jpg?t=1798096874",
       "genres": [
         "Экшен"
       ],
@@ -22728,7 +22728,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 686,
+      "price_rub": 687,
       "is_free": false
     },
     {
@@ -22902,7 +22902,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 710,
+      "price_rub": 711,
       "is_free": false
     },
     {
@@ -22956,7 +22956,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 686,
+      "price_rub": 687,
       "is_free": false
     },
     {
@@ -23696,7 +23696,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 604,
+      "price_rub": 605,
       "is_free": false
     },
     {
@@ -24073,7 +24073,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 856,
+      "price_rub": 858,
       "is_free": false
     },
     {
