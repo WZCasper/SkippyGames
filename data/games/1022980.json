@@ -10,7 +10,8 @@
     "Песочницы (Sandbox)",
     "Выживание (Survival)",
     "Симуляторы жизни",
-    "Иммерсивные симуляторы (Immersive Sim)"
+    "Иммерсивные симуляторы (Immersive Sim)",
+    "Рогалики (Roguelike/Roguelite)"
   ],
   "platforms": [
     "PC"
@@ -38,5 +39,5 @@
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-23T22:49:41Z"
+  "updated_at": "2026-12-28T04:10:10Z"
 }

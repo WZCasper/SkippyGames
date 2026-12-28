@@ -33,7 +33,7 @@
     {
       "id": 5182250,
       "name": "Squad Weapon Skins - Bastion Pack",
-      "price_rub": 1012,
+      "price_rub": 1011,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5182250/71247e7389931b71b2c3b0add1a8a78e957b4378/header.jpg?t=1797012008"
     },
     {
@@ -51,7 +51,7 @@
     {
       "id": 4012030,
       "name": "Squad - Fireteam ",
-      "price_rub": 769,
+      "price_rub": 768,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4012030/089aba488f0d8ea01123decd726692d6a7a29be9/header.jpg?t=1783526095"
     },
     {
@@ -104,5 +104,5 @@
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-23T22:36:00Z"
+  "updated_at": "2026-12-28T03:56:54Z"
 }
