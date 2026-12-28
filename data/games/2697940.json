@@ -14,7 +14,7 @@
   "price_rub": 851,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "ctGuY3Xt5w4",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697940/48bba650b0faeacd40de93d8b31a9ccd08112d18/ss_48bba650b0faeacd40de93d8b31a9ccd08112d18.1920x1080.jpg?t=1797834966",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697940/403fcea149dab9495d0c049bf966514adb673dce/ss_403fcea149dab9495d0c049bf966514adb673dce.1920x1080.jpg?t=1797834966",
@@ -25,7 +25,26 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697940/be61be4d660d44db45cc07b27789fa553883eebf/ss_be61be4d660d44db45cc07b27789fa553883eebf.1920x1080.jpg?t=1797834966",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2697940/f082d0d9c2541698ff98d28a3c54c918e2af2b09/ss_f082d0d9c2541698ff98d28a3c54c918e2af2b09.1920x1080.jpg?t=1797834966"
   ],
-  "upsells": [],
+  "upsells": [
+    {
+      "id": 4834020,
+      "name": "Ascend to ZERO Soundtrack",
+      "price_rub": 737,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4834020/62328bfc90fbdafa31e06ba25030206bc27004c5/header.jpg?t=1783926061"
+    },
+    {
+      "id": 4786430,
+      "name": "Ascend to ZERO - SUPPORTER PACK",
+      "price_rub": 737,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786430/b12d04ef3215d449cf62a1a4b96846642557d276/header.jpg?t=1783926052"
+    },
+    {
+      "id": 5411210,
+      "name": "Ascend to ZERO - Sweet Pack",
+      "price_rub": 810,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411210/6e683c014cb3253c3940a40fcbcba9a44cca2396/header.jpg?t=1794812197"
+    }
+  ],
   "source": "steam",
-  "updated_at": "2026-12-23T23:14:59Z"
+  "updated_at": "2026-12-28T14:57:38Z"
 }

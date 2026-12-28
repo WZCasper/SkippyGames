@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 2326,
+  "price_rub": 2325,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "ZZPt34BFNOQ",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_8ab66d309e4a8b18eb41c4eeb2eb88b668ab01cc.1920x1080.jpg?t=1790325181",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_c059f9ac96893b96e5c6d49f89c0524d09c67689.1920x1080.jpg?t=1790325181",
@@ -47,7 +47,7 @@
     {
       "id": 3524390,
       "name": "Digimon Story Time Stranger - Season Pass",
-      "price_rub": 1412,
+      "price_rub": 1411,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3524390/589b90d8b6fa80ebee34ef6a922fc6f40ca1aac3/header.jpg?t=1775010770"
     },
     {
@@ -89,7 +89,7 @@
     {
       "id": 3524370,
       "name": "Digimon Story Time Stranger - Digimon Anime Song Pack",
-      "price_rub": 1686,
+      "price_rub": 1685,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3524370/69515fca3179f1ca26d17bcea51685c5ffecae55/header.jpg?t=1759444404"
     },
     {
@@ -100,5 +100,5 @@
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-23T23:12:22Z"
+  "updated_at": "2026-12-28T14:57:28Z"
 }

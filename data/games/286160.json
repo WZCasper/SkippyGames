@@ -14,10 +14,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 879,
+  "price_rub": 878,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "lKZVGZEuCHo",
+  "trailer_youtube_id": null,
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/ss_203970c1dd0b8985f9f5c59767517bb7144fb6e9.1920x1080.jpg?t=1798089698",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/9278e403dbfc3674326ade50d1e2736bc93c947c/ss_9278e403dbfc3674326ade50d1e2736bc93c947c.1920x1080.jpg?t=1798089698",
@@ -32,7 +32,7 @@
     {
       "id": 468726,
       "name": "Tabletop Simulator - Zombicide",
-      "price_rub": 654,
+      "price_rub": 653,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/468726/header.jpg?t=1478647919"
     },
     {
@@ -44,7 +44,7 @@
     {
       "id": 405130,
       "name": "Tabletop Simulator - Cosmic Encounter Connector",
-      "price_rub": 654,
+      "price_rub": 653,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405130/header.jpg?t=1523480479"
     },
     {
@@ -74,7 +74,7 @@
     {
       "id": 468723,
       "name": "Tabletop Simulator - Warfighter",
-      "price_rub": 709,
+      "price_rub": 708,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/468723/header.jpg?t=1489594013"
     },
     {
@@ -103,5 +103,5 @@
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-24T12:55:34Z"
+  "updated_at": "2026-12-28T15:49:32Z"
 }
