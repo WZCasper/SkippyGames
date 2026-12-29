@@ -14,7 +14,7 @@
   "price_rub": 0,
   "is_free": true,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "ZTn16n125_A",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739690/30bb55edc8b6616cda097df53522147a0732de1e/ss_30bb55edc8b6616cda097df53522147a0732de1e.1920x1080.jpg?t=1797805238",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739690/e20dc77532b6f77d174d0ebf8149b4e8610b394b/ss_e20dc77532b6f77d174d0ebf8149b4e8610b394b.1920x1080.jpg?t=1797805238",
@@ -27,5 +27,5 @@
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-24T22:59:04Z"
+  "updated_at": "2026-12-29T14:08:08Z"
 }
