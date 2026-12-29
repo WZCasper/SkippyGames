@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:51:38Z",
-  "uah_to_rub_rate": 1.826385,
+  "generated_at": "2026-12-29T02:13:53Z",
+  "uah_to_rub_rate": 1.83011,
   "markup_rub": 500,
   "target_catalog_size": 10000,
   "count": 1885,
@@ -1887,6 +1887,7 @@
       "title": "Barony",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/371970/capsule_616x353.jpg",
       "genres": [
+        "Рогалики (Roguelike/Roguelite)",
         "Шутеры от первого лица (FPS)",
         "Экшен-РПГ (Action-RPG)",
         "Иммерсивные симуляторы (Immersive Sim)"
@@ -2437,7 +2438,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 774,
+      "price_rub": 775,
       "is_free": false
     },
     {
@@ -3276,7 +3277,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 591,
+      "price_rub": 592,
       "is_free": false
     },
     {
@@ -4296,6 +4297,7 @@
       "title": "Cult of the Lamb",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1313140/capsule_616x353.jpg",
       "genres": [
+        "Рогалики (Roguelike/Roguelite)",
         "Приключения",
         "Экшен"
       ],
@@ -5178,7 +5180,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 946,
+      "price_rub": 947,
       "is_free": false
     },
     {
@@ -5348,7 +5350,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 677,
+      "price_rub": 678,
       "is_free": false
     },
     {
@@ -10868,7 +10870,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 752,
+      "price_rub": 753,
       "is_free": false
     },
     {
@@ -11195,7 +11197,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 591,
+      "price_rub": 592,
       "is_free": false
     },
     {
@@ -12299,7 +12301,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 924,
+      "price_rub": 925,
       "is_free": false
     },
     {
@@ -12829,7 +12831,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2355,
+      "price_rub": 2356,
       "is_free": false
     },
     {
@@ -19342,8 +19344,9 @@
       "title": "The Binding of Isaac: Rebirth",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/250900/capsule_616x353.jpg",
       "genres": [
-        "Психологические хорроры",
-        "Экшен"
+        "Рогалики (Roguelike/Roguelite)",
+        "Экшен",
+        "Психологические хорроры"
       ],
       "platforms": [
         "PC"
@@ -19476,7 +19479,7 @@
     {
       "id": 4987740,
       "title": "The Fabricator",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987740/66fb343c535337f7ee3e321cb5ca8e8cd067404f/header.jpg?t=1798046617",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4987740/66fb343c535337f7ee3e321cb5ca8e8cd067404f/header.jpg?t=1798315235",
       "genres": [
         "Экшен"
       ],
@@ -20961,7 +20964,7 @@
     {
       "id": 4286040,
       "title": "Unicycle Together",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4286040/7ba93ad19f40a39830d696385ce3f21a44d87e3a/header.jpg?t=1788098907",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4286040/7ba93ad19f40a39830d696385ce3f21a44d87e3a/header.jpg?t=1798379716",
       "genres": [
         "Экшен"
       ],
@@ -21653,7 +21656,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2829,
+      "price_rub": 3608,
       "is_free": false
     },
     {
@@ -22522,7 +22525,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 677,
+      "price_rub": 678,
       "is_free": false
     },
     {
@@ -22605,7 +22608,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 688,
+      "price_rub": 689,
       "is_free": false
     },
     {
