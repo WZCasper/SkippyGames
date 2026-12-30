@@ -6,9 +6,11 @@
   "description": "✨ Idylls of the Lunar Maria is a match-3-inspired roguelite ✨ \n\nBattle monsters and upgrade your powers with a unique combat system. Meet quirky characters along the way. Whimsical serendipity, mm.\n\nFeatures:• ⚔️ Fight enemies with a unique match-3-inspired gameplay - Match & merge tiles to attack, heal, defend, cast spells! \n\n• 👑 Buy charms and upgrades to drastically change the game and defeat any foes you come across \n\n• ✨ Enjoy a variety of play-styles - Story mode, endless mode, even a rat mode!\n\n🐀 \n\n✨ Tons of characters (240!) to fight against (and with!) ✨\n\nBuild up attacks, defensive moves and special powers using the puzzle grid. Line up combos and strategise against your enemies' unique strategies and twists. \n\n✨ Every run is unique ✨Make game-changing decisions along your journey. The game dynamically varies the types of characters, items and enemies you meet each run.",
   "description_short": "Chat with rats and defeat demons in this story-rich roguelite. Discover the puzzling possibilities of Match-3 combat!",
   "genres": [
-    "Казуальные игры",
     "Головоломки",
-    "Тактические шутеры"
+    "Казуальные игры",
+    "Рогалики (Roguelike/Roguelite)",
+    "Тактические шутеры",
+    "Пошаговые стратегии (TBS)"
   ],
   "platforms": [
     "PC"
@@ -29,5 +31,5 @@
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-26T03:43:48Z"
+  "updated_at": "2026-12-30T13:38:57Z"
 }
