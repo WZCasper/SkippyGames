@@ -6,12 +6,15 @@
   "description": "Join our Discord!\n\nОб игреInspired by games such as Ready or Not, Ground Branch, CoD: Modern Warfare, and Insurgency: Sandstorm. GERONIMO is a highly realistic, tactical, and immersive CQB shooter that has been built from the ground up for Virtual Reality. Play Solo, or with your friends and carry out your operations through our missions, some even inspired by real world raids.\n\nCooperate\n\nWhether you deploy solo or with a full 6-player squad, GERONIMO brings unforgiving tactical shooter gameplay into VR, where careful movement, clear communication, and calculated teamwork are essential. \n\nTrain with your team in dedicated practice environments, including shooting ranges with dynamic targets and customizable killhouses built for refining your tactics before the real mission begins.\n\nIn-Depth Customization\n\nIn GERONIMO, your equipment is built around how you want to operate. Shape your operator’s look, choose your clothing and armor, then fine-tune your weapons and rig with a high level of control. Position pouches where they make sense, configure your vest for the role you’re playing, and set up each weapon platform with the attachments and layout that fit your style.\n\nEvery choice has a practical impact. A heavier setup can slow you down and make long engagements more demanding. Poor optic placement can make target acquisition harder. Your loadout is not just cosmetic; it defines how you move, fight, and survive.\n\nDetailed Gun Mechanics\n\nEvery weapon is built around physical interaction, mechanical detail, and believable handling in VR. From manual bolt locking and magazine changes to charging and slide operation, every action is designed to feel deliberate and responsive.\n\nCarefully crafted animations, hand poses, and moving parts bring each weapon to life. With tactile handling and realistic weapon mechanics, precision and muscle memory matter.\n\nPractice Makes Perfect\n\nSharpen your skills outside of live missions with dedicated IPSC-style courses and killhouse options built for practice, speed, and friendly competition. Run timed shooting challenges to test accuracy under pressure, compare routes with teammates, and refine target acquisition, weapon handling, movement, and control.\n\nKillhouses offer a more tactical way to train, with layouts suited for room clearing, angles, communication, and close-quarters decision-making. Whether warming up before an operation or competing for the fastest clean run, GERONIMO gives players flexible training spaces where improvement is measurable, and rivalry stays friendly.",
   "description_short": "GERONIMO is a realistic tactical VR shooter where you take on high-stakes operations solo or with up to 6 players. Breach and clear hostile environments, customize your weapons and equipment, and execute missions where teamwork, precision, and strategy are essential.",
   "genres": [
-    "Экшен"
+    "Тактические шутеры",
+    "Шутеры от первого лица (FPS)",
+    "Экшен",
+    "Иммерсивные симуляторы (Immersive Sim)"
   ],
   "platforms": [
     "PC"
   ],
-  "price_rub": 1816,
+  "price_rub": 1808,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
@@ -27,5 +30,5 @@
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-26T12:21:43Z"
+  "updated_at": "2026-12-31T04:23:52Z"
 }
