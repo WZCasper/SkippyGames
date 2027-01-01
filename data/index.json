@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T05:12:38Z",
+  "generated_at": "2027-01-01T14:56:41Z",
   "uah_to_rub_rate": 1.843354,
   "markup_rub": 500,
   "target_catalog_size": 10000,
-  "count": 1885,
+  "count": 1884,
   "games": [
     {
       "id": 3767620,
@@ -197,7 +197,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 925,
+      "price_rub": 928,
       "is_free": false
     },
     {
@@ -327,7 +327,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 768,
+      "price_rub": 769,
       "is_free": false
     },
     {
@@ -340,7 +340,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 610,
+      "price_rub": 611,
       "is_free": false
     },
     {
@@ -640,7 +640,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1041,
+      "price_rub": 1044,
       "is_free": false
     },
     {
@@ -855,7 +855,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 691,
+      "price_rub": 692,
       "is_free": false
     },
     {
@@ -959,7 +959,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 678,
+      "price_rub": 679,
       "is_free": false
     },
     {
@@ -988,7 +988,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 737,
+      "price_rub": 738,
       "is_free": false
     },
     {
@@ -1204,7 +1204,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 753,
+      "price_rub": 754,
       "is_free": false
     },
     {
@@ -1288,14 +1288,14 @@
     {
       "id": 3833620,
       "title": "Ariokan™ - create your cards, break the Meta",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3833620/8870ae16bfe70800e653246fd730a61466d29aa8/header.jpg?t=1791200465",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3833620/8870ae16bfe70800e653246fd730a61466d29aa8/header.jpg?t=1798468705",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 1160,
+      "price_rub": 1164,
       "is_free": false
     },
     {
@@ -1325,7 +1325,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 642,
       "is_free": false
     },
     {
@@ -1377,7 +1377,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 643,
+      "price_rub": 644,
       "is_free": false
     },
     {
@@ -1645,7 +1645,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 940,
+      "price_rub": 942,
       "is_free": false
     },
     {
@@ -1697,7 +1697,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 722,
+      "price_rub": 723,
       "is_free": false
     },
     {
@@ -1723,7 +1723,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 632,
+      "price_rub": 633,
       "is_free": false
     },
     {
@@ -2026,7 +2026,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 610,
+      "price_rub": 611,
       "is_free": false
     },
     {
@@ -2122,7 +2122,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 784,
+      "price_rub": 786,
       "is_free": false
     },
     {
@@ -2244,7 +2244,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 858,
+      "price_rub": 859,
       "is_free": false
     },
     {
@@ -2790,7 +2790,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 991,
+      "price_rub": 994,
       "is_free": false
     },
     {
@@ -2868,7 +2868,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 812,
+      "price_rub": 813,
       "is_free": false
     },
     {
@@ -2998,7 +2998,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 913,
+      "price_rub": 915,
       "is_free": false
     },
     {
@@ -3421,7 +3421,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 619,
+      "price_rub": 620,
       "is_free": false
     },
     {
@@ -3733,7 +3733,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 628,
+      "price_rub": 629,
       "is_free": false
     },
     {
@@ -3759,7 +3759,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 610,
+      "price_rub": 611,
       "is_free": false
     },
     {
@@ -3824,7 +3824,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 683,
+      "price_rub": 684,
       "is_free": false
     },
     {
@@ -4138,12 +4138,14 @@
       "title": "Cozy Grove: Camp Spirit",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2021960/2498ce95677d2cd9f8cf834adffeb35bc4681f89/header.jpg?t=1787976366",
       "genres": [
-        "Экшен"
+        "Казуальные игры",
+        "Симуляторы жизни",
+        "Технические симуляторы"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 1210,
+      "price_rub": 1213,
       "is_free": false
     },
     {
@@ -4329,7 +4331,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 737,
+      "price_rub": 738,
       "is_free": false
     },
     {
@@ -4413,7 +4415,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1268,
+      "price_rub": 1272,
       "is_free": false
     },
     {
@@ -4426,7 +4428,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1114,
+      "price_rub": 1118,
       "is_free": false
     },
     {
@@ -4957,7 +4959,7 @@
     {
       "id": 4772840,
       "title": "Deep Reach",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772840/340a4865298d676b813cc3e9b4c0489dbcae1065/header.jpg?t=1798280713",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4772840/340a4865298d676b813cc3e9b4c0489dbcae1065/header.jpg?t=1798731452",
       "genres": [
         "Экшен"
       ],
@@ -5044,7 +5046,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1109,
+      "price_rub": 1112,
       "is_free": false
     },
     {
@@ -5063,14 +5065,14 @@
     {
       "id": 2524850,
       "title": "Denshattack!",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/6a3d69157a5e2af9e4617ac836126cb99947059e/header_alt_assets_1.jpg?t=1797528893",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524850/9e82089d034705eaa84ecb130d04ed1084ce574c/header.jpg?t=1797528893",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 1186,
+      "price_rub": 1189,
       "is_free": false
     },
     {
@@ -5310,7 +5312,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 584,
+      "price_rub": 585,
       "is_free": false
     },
     {
@@ -5323,7 +5325,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 691,
+      "price_rub": 692,
       "is_free": false
     },
     {
@@ -5427,7 +5429,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 643,
+      "price_rub": 644,
       "is_free": false
     },
     {
@@ -5695,7 +5697,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 789,
       "is_free": false
     },
     {
@@ -5960,7 +5962,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 918,
+      "price_rub": 920,
       "is_free": false
     },
     {
@@ -5973,7 +5975,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 881,
+      "price_rub": 883,
       "is_free": false
     },
     {
@@ -6040,7 +6042,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2644,
+      "price_rub": 2655,
       "is_free": false
     },
     {
@@ -6074,7 +6076,9 @@
       "title": "ERODE",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1959020/b14f34e4eee39038a6129f8ad0158beb06de170e/header.jpg?t=1784360394",
       "genres": [
-        "Экшен"
+        "Казуальные игры",
+        "Экшен",
+        "Выживание (Survival)"
       ],
       "platforms": [
         "PC"
@@ -6183,7 +6187,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 667,
+      "price_rub": 668,
       "is_free": false
     },
     {
@@ -6326,7 +6330,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 993,
+      "price_rub": 996,
       "is_free": false
     },
     {
@@ -6703,7 +6707,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 880,
+      "price_rub": 882,
       "is_free": false
     },
     {
@@ -6974,7 +6978,7 @@
     {
       "id": 3184730,
       "title": "Find Us Cats",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184730/ba04e70092b45cffdab4c6c1d9babde83bc9f3ef/header.jpg?t=1785464202",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3184730/ba04e70092b45cffdab4c6c1d9babde83bc9f3ef/header.jpg?t=1798659123",
       "genres": [
         "Экшен"
       ],
@@ -7340,7 +7344,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 595,
+      "price_rub": 596,
       "is_free": false
     },
     {
@@ -7392,7 +7396,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 573,
+      "price_rub": 574,
       "is_free": false
     },
     {
@@ -7409,7 +7413,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1358,
+      "price_rub": 1363,
       "is_free": false
     },
     {
@@ -7764,7 +7768,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 665,
+      "price_rub": 666,
       "is_free": false
     },
     {
@@ -7985,7 +7989,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 687,
+      "price_rub": 688,
       "is_free": false
     },
     {
@@ -8062,7 +8066,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 880,
+      "price_rub": 882,
       "is_free": false
     },
     {
@@ -8183,7 +8187,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1507,
+      "price_rub": 1512,
       "is_free": false
     },
     {
@@ -8227,7 +8231,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 782,
+      "price_rub": 784,
       "is_free": false
     },
     {
@@ -8448,7 +8452,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 711,
+      "price_rub": 712,
       "is_free": false
     },
     {
@@ -8556,7 +8560,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 643,
+      "price_rub": 644,
       "is_free": false
     },
     {
@@ -8565,13 +8569,14 @@
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1145350/capsule_616x353.jpg",
       "genres": [
         "Экшен",
+        "Рогалики (Roguelike/Roguelite)",
         "Слэшеры",
         "Экшен-РПГ (Action-RPG)"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 1006,
+      "price_rub": 1009,
       "is_free": false
     },
     {
@@ -8584,7 +8589,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 795,
+      "price_rub": 797,
       "is_free": false
     },
     {
@@ -8688,7 +8693,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 812,
+      "price_rub": 813,
       "is_free": false
     },
     {
@@ -8753,7 +8758,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 656,
+      "price_rub": 657,
       "is_free": false
     },
     {
@@ -8792,7 +8797,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 749,
+      "price_rub": 751,
       "is_free": false
     },
     {
@@ -8961,7 +8966,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 595,
+      "price_rub": 563,
       "is_free": false
     },
     {
@@ -9000,7 +9005,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 639,
+      "price_rub": 592,
       "is_free": false
     },
     {
@@ -9214,7 +9219,7 @@
     {
       "id": 4685090,
       "title": "Hold'em Fold'em Poker",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685090/f875f9f3524a184fe5d85f324b432c52c32f3cd0/header.jpg?t=1797530141",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4685090/f875f9f3524a184fe5d85f324b432c52c32f3cd0/header.jpg?t=1798768213",
       "genres": [
         "Экшен"
       ],
@@ -9485,7 +9490,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 628,
+      "price_rub": 629,
       "is_free": false
     },
     {
@@ -9498,7 +9503,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 898,
+      "price_rub": 900,
       "is_free": false
     },
     {
@@ -9576,7 +9581,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 773,
+      "price_rub": 775,
       "is_free": false
     },
     {
@@ -9693,7 +9698,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 779,
+      "price_rub": 780,
       "is_free": false
     },
     {
@@ -9780,14 +9785,14 @@
     {
       "id": 2950790,
       "title": "IRON NEST: Heavy Turret Simulator",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/c55858080aa70b6d820b80e3a89c1605caaa32f7/header_alt_assets_2.jpg?t=1797588828",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/e6c9e990560078611472e5dab98e79a405ed33f4/header.jpg?t=1797588828",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 911,
+      "price_rub": 913,
       "is_free": false
     },
     {
@@ -10059,12 +10064,17 @@
       "title": "Infinitevania",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1983620/capsule_616x353.jpg",
       "genres": [
-        "Экшен"
+        "Метроидвании",
+        "Платформеры",
+        "Экшен",
+        "Экшен-адвенчуры",
+        "Приключения",
+        "Песочницы (Sandbox)"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 729,
+      "price_rub": 730,
       "is_free": false
     },
     {
@@ -10198,7 +10208,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 865,
+      "price_rub": 867,
       "is_free": false
     },
     {
@@ -10809,7 +10819,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2589,
+      "price_rub": 2600,
       "is_free": false
     },
     {
@@ -11386,7 +11396,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 718,
+      "price_rub": 719,
       "is_free": false
     },
     {
@@ -11545,7 +11555,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 718,
+      "price_rub": 719,
       "is_free": false
     },
     {
@@ -11584,7 +11594,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2123,
+      "price_rub": 2131,
       "is_free": false
     },
     {
@@ -11757,7 +11767,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1342,
+      "price_rub": 1346,
       "is_free": false
     },
     {
@@ -12007,7 +12017,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1525,
+      "price_rub": 1530,
       "is_free": false
     },
     {
@@ -12025,7 +12035,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1598,
+      "price_rub": 1604,
       "is_free": false
     },
     {
@@ -12044,14 +12054,14 @@
     {
       "id": 3583940,
       "title": "Master of Balance",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3583940/95df83f01c4e77a1976060e2ab1b295b9c29651d/header.jpg?t=1792074872",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3583940/95df83f01c4e77a1976060e2ab1b295b9c29651d/header.jpg?t=1798384912",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 770,
+      "price_rub": 771,
       "is_free": false
     },
     {
@@ -12608,14 +12618,14 @@
     {
       "id": 3864290,
       "title": "Monkey Wave",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3864290/edf985267d6d15bc5f16eaaac85ad21bf907a310/header.jpg?t=1795020516",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3864290/edf985267d6d15bc5f16eaaac85ad21bf907a310/header.jpg?t=1798726915",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 755,
+      "price_rub": 756,
       "is_free": false
     },
     {
@@ -12737,7 +12747,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 705,
+      "price_rub": 706,
       "is_free": false
     },
     {
@@ -12750,7 +12760,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 641,
+      "price_rub": 642,
       "is_free": false
     },
     {
@@ -13964,7 +13974,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 654,
+      "price_rub": 655,
       "is_free": false
     },
     {
@@ -14029,7 +14039,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 977,
+      "price_rub": 979,
       "is_free": false
     },
     {
@@ -14115,14 +14125,14 @@
     {
       "id": 3891880,
       "title": "Orbital",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891880/7e9e3811d7cd5a8dccdbae434d1a7cce75743713/header_alt_assets_0.jpg?t=1795494360",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891880/114bdcb2bc2f896dd4b0af0f3a9d707c2c08ae39/header_russian.jpg?t=1798600031",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 610,
+      "price_rub": 611,
       "is_free": false
     },
     {
@@ -14213,7 +14223,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 667,
+      "price_rub": 668,
       "is_free": false
     },
     {
@@ -14361,7 +14371,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1435,
+      "price_rub": 1440,
       "is_free": false
     },
     {
@@ -14755,7 +14765,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 639,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -14885,7 +14895,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 861,
+      "price_rub": 863,
       "is_free": false
     },
     {
@@ -14993,7 +15003,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 619,
+      "price_rub": 620,
       "is_free": false
     },
     {
@@ -15032,7 +15042,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 850,
+      "price_rub": 852,
       "is_free": false
     },
     {
@@ -15110,7 +15120,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 676,
+      "price_rub": 677,
       "is_free": false
     },
     {
@@ -15292,7 +15302,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 815,
+      "price_rub": 817,
       "is_free": false
     },
     {
@@ -15729,7 +15739,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 911,
+      "price_rub": 913,
       "is_free": false
     },
     {
@@ -15962,7 +15972,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1050,
+      "price_rub": 1053,
       "is_free": false
     },
     {
@@ -15975,7 +15985,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 2589,
+      "price_rub": 2600,
       "is_free": false
     },
     {
@@ -16162,7 +16172,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 628,
+      "price_rub": 629,
       "is_free": false
     },
     {
@@ -16778,7 +16788,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 957,
+      "price_rub": 959,
       "is_free": false
     },
     {
@@ -16853,7 +16863,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1068,
+      "price_rub": 1071,
       "is_free": false
     },
     {
@@ -16970,7 +16980,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 738,
+      "price_rub": 740,
       "is_free": false
     },
     {
@@ -17026,7 +17036,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 606,
+      "price_rub": 607,
       "is_free": false
     },
     {
@@ -17203,7 +17213,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 806,
+      "price_rub": 808,
       "is_free": false
     },
     {
@@ -17216,7 +17226,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1472,
+      "price_rub": 1282,
       "is_free": false
     },
     {
@@ -17255,7 +17265,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 608,
+      "price_rub": 609,
       "is_free": false
     },
     {
@@ -17918,7 +17928,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 691,
+      "price_rub": 692,
       "is_free": false
     },
     {
@@ -18020,7 +18030,7 @@
     {
       "id": 4369490,
       "title": "Soulbound: Online",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369490/9f839123631aaa41a5eb021ccba2262ed4a079a7/header_alt_assets_3.jpg?t=1797528688",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4369490/5a10fdedfe10b71a87b0a7a0600c0c048a93de41/header.jpg?t=1798668398",
       "genres": [
         "Экшен"
       ],
@@ -18237,7 +18247,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 856,
+      "price_rub": 858,
       "is_free": false
     },
     {
@@ -18430,7 +18440,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 667,
+      "price_rub": 668,
       "is_free": false
     },
     {
@@ -18534,7 +18544,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 713,
+      "price_rub": 714,
       "is_free": false
     },
     {
@@ -18641,14 +18651,14 @@
     {
       "id": 4058190,
       "title": "Streetlight Syndicate",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058190/204e706a8c06af3322fafb862b93f5a30c5a246f/header.jpg?t=1796845819",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058190/204e706a8c06af3322fafb862b93f5a30c5a246f/header.jpg?t=1798508283",
       "genres": [
         "Экшен"
       ],
       "platforms": [
         "PC"
       ],
-      "price_rub": 733,
+      "price_rub": 734,
       "is_free": false
     },
     {
@@ -19103,7 +19113,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 738,
+      "price_rub": 740,
       "is_free": false
     },
     {
@@ -19237,7 +19247,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 850,
+      "price_rub": 852,
       "is_free": false
     },
     {
@@ -19543,7 +19553,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 667,
+      "price_rub": 668,
       "is_free": false
     },
     {
@@ -19677,7 +19687,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 619,
+      "price_rub": 620,
       "is_free": false
     },
     {
@@ -19690,7 +19700,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 781,
+      "price_rub": 782,
       "is_free": false
     },
     {
@@ -19916,7 +19926,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1571,
+      "price_rub": 1577,
       "is_free": false
     },
     {
@@ -20433,7 +20443,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1032,
+      "price_rub": 1035,
       "is_free": false
     },
     {
@@ -20673,7 +20683,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1857,
+      "price_rub": 1864,
       "is_free": false
     },
     {
@@ -20712,7 +20722,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 795,
+      "price_rub": 797,
       "is_free": false
     },
     {
@@ -20725,7 +20735,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1277,
+      "price_rub": 1282,
       "is_free": false
     },
     {
@@ -20886,7 +20896,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 610,
+      "price_rub": 611,
       "is_free": false
     },
     {
@@ -20899,7 +20909,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 639,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -21281,7 +21291,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 878,
+      "price_rub": 880,
       "is_free": false
     },
     {
@@ -21398,7 +21408,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 715,
+      "price_rub": 716,
       "is_free": false
     },
     {
@@ -21489,7 +21499,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 788,
+      "price_rub": 789,
       "is_free": false
     },
     {
@@ -21584,7 +21594,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1716,
+      "price_rub": 1722,
       "is_free": false
     },
     {
@@ -21747,7 +21757,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 667,
+      "price_rub": 668,
       "is_free": false
     },
     {
@@ -22085,7 +22095,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 784,
+      "price_rub": 786,
       "is_free": false
     },
     {
@@ -22175,7 +22185,11 @@
       "title": "Wrestling Classics: Olde Timey Pro Wrestling",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2074820/870f41b9fdbbaba49a4418e3cc6eadb9513de154/header.jpg?t=1794553386",
       "genres": [
-        "Экшен"
+        "Спортивные симуляторы",
+        "Файтинги",
+        "Аркадные гонки",
+        "Экшен",
+        "Технические симуляторы"
       ],
       "platforms": [
         "PC"
@@ -22219,7 +22233,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 799,
+      "price_rub": 800,
       "is_free": false
     },
     {
@@ -22453,7 +22467,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 669,
+      "price_rub": 670,
       "is_free": false
     },
     {
@@ -22479,7 +22493,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 839,
+      "price_rub": 841,
       "is_free": false
     },
     {
@@ -22757,7 +22771,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 687,
+      "price_rub": 688,
       "is_free": false
     },
     {
@@ -22838,7 +22852,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 1488,
+      "price_rub": 1494,
       "is_free": false
     },
     {
@@ -22931,7 +22945,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 711,
+      "price_rub": 712,
       "is_free": false
     },
     {
@@ -23250,7 +23264,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 639,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -23729,19 +23743,6 @@
       "is_free": false
     },
     {
-      "id": 4868150,
-      "title": "仙门守护者",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868150/ad222e3e31fb9d2f7caf7c3bb1520b2bd4d90a95/header.jpg?t=1797150320",
-      "genres": [
-        "Экшен"
-      ],
-      "platforms": [
-        "PC"
-      ],
-      "price_rub": 628,
-      "is_free": false
-    },
-    {
       "id": 4886420,
       "title": "令和もぐんまのやぼう -あなたのまちも ぐんまけん-",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4886420/202ff96225df70d186dde9262bde505bf074cf42/header.jpg?t=1785855730",
@@ -23907,7 +23908,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 733,
+      "price_rub": 734,
       "is_free": false
     },
     {
@@ -24102,7 +24103,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 858,
+      "price_rub": 859,
       "is_free": false
     },
     {
@@ -24505,7 +24506,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 639,
+      "price_rub": 640,
       "is_free": false
     },
     {
@@ -24596,7 +24597,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 606,
+      "price_rub": 607,
       "is_free": false
     },
     {
@@ -24830,7 +24831,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 933,
+      "price_rub": 935,
       "is_free": false
     },
     {
@@ -24960,7 +24961,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 575,
+      "price_rub": 576,
       "is_free": false
     },
     {
@@ -24999,7 +25000,7 @@
       "platforms": [
         "PC"
       ],
-      "price_rub": 628,
+      "price_rub": 629,
       "is_free": false
     },
     {

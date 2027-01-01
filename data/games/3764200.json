@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 2589,
+  "price_rub": 2600,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "fXVy4mALHLY",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1798076642",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.1920x1080.jpg?t=1798076642",
@@ -29,19 +29,19 @@
     {
       "id": 5857780,
       "name": "Resident Evil Requiem — набор Anniversary Kit",
-      "price_rub": 2295,
+      "price_rub": 2305,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857780/6ec69b1edeaac9c7a0fed095fb133d26ca4c67d7/header.jpg?t=1797984029"
     },
     {
       "id": 5857750,
       "name": "Resident Evil Requiem — «Эхо Спенсера»",
-      "price_rub": 1103,
+      "price_rub": 1106,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5857750/422372388c5d3e7c0ea21fc5cc05f1d761d65e28/header.jpg?t=1797990201"
     },
     {
       "id": 3990820,
       "name": "Resident Evil Requiem — набор Deluxe Kit",
-      "price_rub": 1217,
+      "price_rub": 1221,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3990820/4553312fa87839e8aeb481e6a157b3f9fcf02c3c/header.jpg?t=1798076729"
     },
     {
@@ -53,10 +53,10 @@
     {
       "id": 4460240,
       "name": "Resident Evil Requiem Original Soundtrack",
-      "price_rub": 1023,
+      "price_rub": 1025,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4460240/d0ac8e930c123a16e1bc313e389df0ebd862e97e/header.jpg?t=1785387070"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-27T12:42:24Z"
+  "updated_at": "2027-01-01T14:04:11Z"
 }

@@ -7,13 +7,14 @@
   "description_short": "Обуздайте тёмную магию и выйдите за пределы подземного мира, чтобы бросить вызов титану времени, в этом захватывающем продолжении титулованной игры в жанре rogue-like.",
   "genres": [
     "Экшен",
+    "Рогалики (Roguelike/Roguelite)",
     "Слэшеры",
     "Экшен-РПГ (Action-RPG)"
   ],
   "platforms": [
     "PC"
   ],
-  "price_rub": 1006,
+  "price_rub": 1009,
   "is_free": false,
   "trailer_video": null,
   "trailer_youtube_id": null,
@@ -31,10 +32,10 @@
     {
       "id": 2950840,
       "name": "Hades II Original Soundtrack",
-      "price_rub": 748,
+      "price_rub": 749,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950840/7c074d8980acb70d9f3a24af6e8a81b89dae9fc3/header.jpg?t=1758829232"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-27T22:01:46Z"
+  "updated_at": "2027-01-01T14:31:47Z"
 }
