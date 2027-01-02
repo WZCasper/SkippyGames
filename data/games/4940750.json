@@ -24,7 +24,14 @@
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940750/06af09f1c9ce74409e67cced5fd2f4a21473ee24/ss_06af09f1c9ce74409e67cced5fd2f4a21473ee24.1920x1080.jpg?t=1792980622",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940750/f94b1059c219a9dff27c65d1b422cb71441c0996/ss_f94b1059c219a9dff27c65d1b422cb71441c0996.1920x1080.jpg?t=1792980622"
   ],
-  "upsells": [],
+  "upsells": [
+    {
+      "id": 4941470,
+      "name": "Vealo Pro - Windows Customization",
+      "price_rub": 646,
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4941470/817e222da8c1516fc3b34c26412b09163c23a632/header.jpg?t=1792980631"
+    }
+  ],
   "source": "steam",
-  "updated_at": "2026-12-28T15:51:37Z"
+  "updated_at": "2027-01-02T12:55:26Z"
 }

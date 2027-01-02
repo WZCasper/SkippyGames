@@ -6,7 +6,8 @@
   "description": "Fishbait is a casual 2-4 player card game about survival where the last fish standing wins.\n\nAVOID THE TRAPThere are dangerous \"Trap\" cards hidden in the deck. If you draw the trap card, you die. \n\n CAUGHT BY FISHERMANTo survive, you need to outsmart your opponents, and use special cards like \"Skip\", \"Favor\", \"Look\" to give yourself an advantage.\n\n \n\nONLINE MULTIPLAYERYou can play against others around the world or create private games with friends.",
   "description_short": "Dive into Fishbait, a 4-player survival card game where every draw is a gamble. Avoid the Traps, play your cards right, and sabotage your rivals in a race to be the last fish swimming. Fast-paced, strategic, and dangerously addictive.",
   "genres": [
-    "Экшен"
+    "Казуальные игры",
+    "Выживание (Survival)"
   ],
   "platforms": [
     "PC"
@@ -14,7 +15,7 @@
   "price_rub": 0,
   "is_free": true,
   "trailer_video": null,
-  "trailer_youtube_id": null,
+  "trailer_youtube_id": "CZwiHzRu5RA",
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001860/61830ca9981025ada6bc3102de2b8408faa6ec4d/ss_61830ca9981025ada6bc3102de2b8408faa6ec4d.1920x1080.jpg?t=1785335740",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001860/89cb8298ec083a14cf6d2bbdef79b806f589c27f/ss_89cb8298ec083a14cf6d2bbdef79b806f589c27f.1920x1080.jpg?t=1785335740",
@@ -25,5 +26,5 @@
   ],
   "upsells": [],
   "source": "steam",
-  "updated_at": "2026-12-28T15:10:22Z"
+  "updated_at": "2027-01-02T12:44:02Z"
 }
