@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 794,
+  "price_rub": 797,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "rqjR_IrJPac",
+  "trailer_youtube_id": null,
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617230/6900a81620f6bbef02023616163acf38d44b7eef/ss_6900a81620f6bbef02023616163acf38d44b7eef.1920x1080.jpg?t=1798014327",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617230/69b947dffcb3288bf160447c1f642ecd384001ca/ss_69b947dffcb3288bf160447c1f642ecd384001ca.1920x1080.jpg?t=1798014327",
@@ -29,10 +29,10 @@
     {
       "id": 5337680,
       "name": "Retail Rivals: Kitchen Chaos",
-      "price_rub": 690,
+      "price_rub": 692,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337680/90c0d1fd49b3a8c5cec9b838975f66203dc936cf/header.jpg?t=1798015945"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-28T15:02:39Z"
+  "updated_at": "2027-01-02T04:39:00Z"
 }

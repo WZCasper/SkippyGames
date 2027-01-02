@@ -11,10 +11,10 @@
   "platforms": [
     "PC"
   ],
-  "price_rub": 1234,
+  "price_rub": 1242,
   "is_free": false,
   "trailer_video": null,
-  "trailer_youtube_id": "5qlEuCfb8Qk",
+  "trailer_youtube_id": null,
   "screenshots": [
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424420/7c10cff878dbce71f1b7a1a7e369924949282c58/ss_7c10cff878dbce71f1b7a1a7e369924949282c58.1920x1080.jpg?t=1797875989",
     "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2424420/aa9600594fa54fff554d4f44ca507847cea590f4/ss_aa9600594fa54fff554d4f44ca507847cea590f4.1920x1080.jpg?t=1797875989",
@@ -29,34 +29,34 @@
     {
       "id": 5557680,
       "name": "Avatar Legends: The Fighting Game - Tagah Character Pack",
-      "price_rub": 774,
+      "price_rub": 777,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661"
     },
     {
       "id": 5599090,
       "name": "Avatar Legends: The Fighting Game - Avatar Aang Movie Stage",
-      "price_rub": 610,
+      "price_rub": 611,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599090/45fadf865494542f25ae9b1e3ec9d275fd8efb31/header.jpg?t=1797908673"
     },
     {
       "id": 5557690,
       "name": "Avatar Legends: The Fighting Game - Baby Support Pack",
-      "price_rub": 681,
+      "price_rub": 683,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557690/0887512715dc21fe5f125dc3d300aa877fc972de/header.jpg?t=1797908666"
     },
     {
       "id": 5557710,
       "name": "Avatar Legends: The Fighting Game - Winter Support Pack",
-      "price_rub": 681,
+      "price_rub": 683,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557710/2ce019a542785cb39f19e859f5ce5bf0fcecba93/header.jpg?t=1797908670"
     },
     {
       "id": 5017890,
       "name": "Avatar Legends: The Fighting Game - Deluxe Edition Upgrade",
-      "price_rub": 944,
+      "price_rub": 948,
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5017890/16770b60ffc05dada04999d5a06e63408569a770/header.jpg?t=1797908863"
     }
   ],
   "source": "steam",
-  "updated_at": "2026-12-28T14:58:01Z"
+  "updated_at": "2027-01-02T04:11:11Z"
 }
